@@ -1,0 +1,44 @@
+name: Daily Reframe
+
+on:
+  schedule:
+    # Fires ~3 min before 5am / 12pm / 5pm Pacific. Two UTC times per slot
+    # cover PST (UTC-8) and PDT (UTC-7); the script only sends from the one
+    # that lands in the right window, then sleeps until the exact minute.
+    - cron: "57 11,12 * * *"   # 5am
+    - cron: "57 18,19 * * *"   # 12pm
+    - cron: "57 23,0 * * *"    # 5pm
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Slot to send (auto = based on current time)"
+        type: choice
+        options: [morning, midday, evening, auto]
+        default: morning
+      day:
+        description: "Day number 1-365 (blank = today)"
+        required: false
+
+concurrency:
+  group: daily-reframe-${{ github.event.schedule || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send note
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TZ_NAME: America/Los_Angeles
+          START_DATE: "2026-11-29"
+        run: |
+          ARGS="--slot ${{ github.event.inputs.slot || 'auto' }}"
+          if [ -n "${{ github.event.inputs.day }}" ]; then ARGS="$ARGS --day ${{ github.event.inputs.day }}"; fi
+          python scripts/send.py $ARGS

@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Expected value",
+  "text": "Don't ask 'will this work?' Ask 'if I did this 100 times, would I come out ahead?' One flip is luck. A hundred is a strategy. 🎲"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "期望值",
+  "text": "别问“这次能不能成”，问“同样的选择做一百次，我赚不赚”。单次看运气，百次看期望值。今天的决定，经得起一百次吗？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Ruin avoidance",
+  "text": "Rule zero: stay in the game. A 90% shot at doubling is a terrible bet if the other 10% ends the game. Never stake what you can't afford to lose."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "单点依赖",
+  "text": "别把人生押在一个人、一份工作、一只股票上。单点依赖 = 单点崩溃。今天检查一下：你手里有几个篮子？🧺"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Asymmetric bets",
+  "text": "Today's hunt: one move where the downside is a mildly awkward email and the upside is a new door. Send the email. ✉️"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "不对称思维",
+  "text": "下注前先看赔率：投简历花十分钟，回报可能是一份新工作；跟网友吵架花一小时，最好结果是赢了个寂寞。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Optionality",
+  "text": "Options are freedom you can store. Savings, skills, friendships — each is a door you don't have to walk through yet. Build one more door today."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "选择权",
+  "text": "存款、技能、人脉，本质都是“选择权”。手里选项越多，越不容易被老板、对象、市场PUA。今天给自己多存一个选项。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Decision budget",
+  "text": "You get a handful of truly sharp decisions per day. Don't burn them on what to wear. Automate the trivial; save your brain for choices that compound."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "单向门/双向门",
+  "text": "换发型是双向门，纹身是单向门 💇。能回头的事快速试，回不了头的事慢慢想。别把点奶茶纠结成结婚。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Regret minimization",
+  "text": "Picture yourself at 80 flipping through today. Which option would she be annoyed you skipped? That's usually your answer."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "便宜的错误",
+  "text": "今天允许自己犯一个便宜的错。花小钱、丢小脸买来的经验，是全世界性价比最高的学费。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Opportunity cost",
+  "text": "Every 'yes' has an invisible price tag: the best thing you'd do instead. That 'quick' meeting costs a deep-work morning. Check the tag before you pay."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "机会成本",
+  "text": "免费的最贵。白嫖的讲座吃掉一个周末，“顺手”帮的忙吃掉一个下午。今天每说一次“好的”，先看看被挤掉的是什么。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Hell yes or no",
+  "text": "If it's not a 'hell yes', it's a no. Lukewarm yeses are how calendars, closets and relationships fill up with things you don't love."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "默认选项",
+  "text": "很多选择不是你做的，是“默认”替你做的：自动续费、顺路的饭店、习惯性刷手机。今天挑一个默认设置，改掉它。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Margin of safety",
+  "text": "Plan like a bridge engineer: build for 3x the expected load. Buffer your budget, your schedule, your patience. Life always sends a heavier truck. 🌉"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "证伪思维",
+  "text": "做决定前，先找一条反对自己的理由。找不到，不是你太对，是你没认真找 🔍"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Thresholds",
+  "text": "Some things pay zero until they pay everything — water doesn't boil at 98°C. Languages, savings, an audience. Are you quitting at 98 degrees? 🔥"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "25-5法则",
+  "text": "列出25件想做的事，圈出前5件。剩下20件不是“以后再说”，是“坚决不碰”。最危险的不是坏选项，是还不错的选项。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Minimum viable action",
+  "text": "Motivation shows up after you start, not before. Shrink today's scary task until it's embarrassingly small: open the doc, write one line."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "试错预算",
+  "text": "每月给自己留一笔“试错预算”：一点钱、几个晚上，专门试新东西。预算内亏了不心疼，赚了就是惊喜。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Satisficing",
+  "text": "Maximizers get the best toaster and the worst mood. Set your 'good enough' bar before you shop, buy the first thing that clears it, move on. 🍞"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "选择过载",
+  "text": "选项越多越难开心，三十种口味的冰淇淋店最让人纠结 🍦。主动砍选项：三选一，比三十选一幸福。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Planning fallacy",
+  "text": "Your plan says 2 weeks. Your plans have always said 2 weeks and taken 5. Trust your track record, not the vibes — apply your personal fudge factor."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "反馈速度",
+  "text": "挑反馈快的事去练：发帖看数据、小额试投、每周复盘。反馈越慢，越容易骗自己。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Think in ranges",
+  "text": "Estimate in ranges, not numbers. 'Between 3 and 8 weeks' is honest; '4 weeks' is a wish. Ranges force you to plan for the bad end."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "概率思维",
+  "text": "别说“肯定行”或“肯定不行”，说“我觉得七成”。给信念标上概率，被打脸时就不是破防，而是更新。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Fat tails",
+  "text": "A few days decide most of the year — one call, one intro, one bad trade. Stay exposed to lucky breaks and fenced off from disasters."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "样本量",
+  "text": "试一次不成就说“这条路不行”？样本量为1的结论，跟算命差不多。给一个方法至少十次机会，再下判断。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Cost of being wrong",
+  "text": "Before arguing whether you're right, ask what it costs if you're wrong. Wrong restaurant = meh dinner. Wrong co-signer = years. Match effort to stakes."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "逆向思维",
+  "text": "所有人都在买的时候，问一句：谁在卖？热闹的地方，通常是接盘侠的集合点 🪤"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Barbell strategy",
+  "text": "Be boringly safe with 90% and wildly playful with 10%. Safe enough to never get wiped out, playful enough to get lucky."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "无悔动作",
+  "text": "看不清方向时，先做“怎样都不亏”的事：存钱、学技能、睡好觉、维护关系。无论未来往哪走，这些都是加分项。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Decision journal",
+  "text": "Your memory is a PR agent that rewrites history in your favour. Before a big call today, jot: what I expect, why, how sure. Future you needs receipts. 🧾"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Zero-based thinking",
+  "text": "Daily clean-slate test: if I weren't already doing this, would I start it today? If not, yesterday's effort isn't a reason — just a story."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "退出思维",
+  "text": "会坚持是本事，会退出是更大的本事。高手不是从不弃牌，是知道哪手牌该弃 🃏"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Anchoring",
+  "text": "The first number said out loud becomes gravity. Selling? Name your price first, and high. Buying? Ignore their anchor and reset with your own research."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "锚定效应",
+  "text": "原价1999，现价399？那个1999就是专门划给你看的 ⚓。别跟划掉的数字比，跟你心里的价值比。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Scarcity tricks",
+  "text": "'Only 2 left! Ends tonight!' Urgency is a sales tactic wearing a stopwatch. A good deal at 11:59 is still good next week — or you never needed it."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "从众效应",
+  "text": "排队的店不一定好吃，可能只是排队的人在等排队的人 🧍🧍。别人都选 ≠ 适合你，热度是信号，不是证据。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Endowment effect",
+  "text": "You overvalue things just because they're yours. Decluttering or holding a stock? Ask: if I didn't own this, would I buy it today at this price?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "损失厌恶",
+  "text": "“不买就亏了”比“买了能赚”更让人上头。商家卖的从来不是产品，是你的怕。心动时问：我是想要，还是怕错过？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Expected value",
+  "text": "Asking for a raise: 30% chance of yes × real money vs 70% chance of 'not now' × mild awkwardness. The math says ask. The ego says hide. Trust the math."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "BATNA",
+  "text": "谈判前先想清楚：谈崩了我去哪？有备选的人语气自然稳，没备选的人，讨价还价最后都变成讨好。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Cheap experiments",
+  "text": "Don't quit your job to open a bakery. Sell 20 loaves on Saturday first. Reality is a cheap consultant if you ask it small questions. 🥖"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "低成本验证",
+  "text": "先卖再做：发个问卷、挂个预售链接，看有没有人真掏钱。点赞不算数，付款才算投票 🗳️"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pre-mortem",
+  "text": "Before committing, fast-forward: it's 6 months later and this failed spectacularly. Write the 3 likeliest reasons. Now fix them before they happen."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "红队思维",
+  "text": "找一个最爱抬杠的朋友，专门给你的计划挑刺。被朋友喷一顿，好过被市场教育一年。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Advice distance",
+  "text": "Before replying to that infuriating message, ask what you'd tell a friend in your shoes. Distance turns panic into perspective."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "10/10/10法则",
+  "text": "要不要说出口？想想10分钟后、10个月后、10年后的感受。大多数尴尬只活10分钟，大多数遗憾能活10年。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Analysis paralysis",
+  "text": "More research is often procrastination in a lab coat 🥼. When new info stops changing your mind, you're done. Decide and move."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "行动换信息",
+  "text": "能回头的决定，与其想一周，不如试一周。行动带来的信息，比你在脑子里推演一百遍都真。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Cash flow",
+  "text": "Paper profit doesn't pay rent. A 'valuable' collection, a 'growing' side hustle, a friend who 'owes you' — how much actual cash lands, and when? 💸"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "固定开支",
+  "text": "收入会波动，房租不会。固定开支越低，自由越高：能拒绝烂工作、烂老板、烂项目。先把底压低，再谈理想。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Survivorship bias",
+  "text": "You hear from the dropout billionaire, not the 10,000 dropouts who didn't make it. Before copying a success story, ask where the graveyard is."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "基础概率",
+  "text": "“我不一样”是韭菜最常说的话 🌱。先查同类事情的平均结局，再想自己凭什么例外。不是劝退，是带着地图出发。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Sunk cost",
+  "text": "Bad movie, 40 minutes in. The ticket's gone either way — the only question is whether you also donate the next 80 minutes. Walk out. 🎬"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "补仓陷阱",
+  "text": "亏了就补仓摊低成本？先问：如果现在手里是现金，我还会买它吗？不会，那补仓只是给错误续费。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Diminishing returns",
+  "text": "Hour ten of polishing buys far less than hour one. Is the next unit of effort worth more here than anywhere else? Ship at 'very good'."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "杠杆",
+  "text": "杠杆是放大器，不分好坏 📢。顺风时让你像天才，逆风时让你直接下桌。别借钱去赌你输不起的局。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Portable skills",
+  "text": "Pick the job that teaches portable skills over the one with the shinier title. Titles stay with the company; skills leave with you."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "全成本比较",
+  "text": "比较两个offer别只看工资。算上通勤、成长、加班和老板的情绪稳定性——年薪多两万，可能是拿两百小时和一个胃换的。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Under-promise buffer",
+  "text": "Promise Thursday, deliver Tuesday. Under-commit with a buffer and you're a hero; over-commit without one and you're an apology machine."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "对比项",
+  "text": "买东西只看一个选项，必被套路。至少找一个替代品对比：这钱不花在这，还能干嘛？没有对比，就没有价格。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Coin flip test",
+  "text": "Torn between two reversible options? Flip a coin. Notice which side you were secretly hoping for while it was in the air. That's your answer. 🪙"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "不决策的代价",
+  "text": "不做决定也是一种决定，而且通常是最差的那种。拖着不回offer、拖着不分手、拖着不卖——时间替你选了，还收你利息。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Falsifiability",
+  "text": "Ask yourself: what would have to be true for me to change my mind? If the answer is 'nothing', you're not deciding — you're defending."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "止损线",
+  "text": "炒股要设止损线，恋爱、项目、副业也要。开始前就写下“到什么程度我就撤”，别等上头了让恋爱脑拍板。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Thinking in bets",
+  "text": "Someone's absolutely certain? Ask 'wanna bet $100?' Watch 'definitely' shrink to 'well, probably'. Works on others; works even better on yourself."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "风险共担",
+  "text": "别人劝你冲之前，先问：亏了谁买单？给建议又不用担风险的人，胆子永远比你大。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Compounding risk",
+  "text": "A 1% chance of disaster each week isn't 1% — it's roughly a coin flip by year-end. Small risks repeated are big risks in disguise."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "保险思维",
+  "text": "买保险不是赌你会出事，是花小钱买“出事也不至于完蛋”。好的风控，平时看起来都像浪费。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Hidden price tag",
+  "text": "That $6 daily coffee is really ~$2,000 a year: a flight, a course, a chunk of emergency fund. Not 'don't buy' — just 'buy on purpose'. ☕"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "结果≠决策",
+  "text": "今天结果好，不代表决策好；结果差，也不代表你蠢。闯红灯没出事 ≠ 闯红灯是对的 🚦。复盘看信息、逻辑和执行，别只看骰子。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Resulting",
+  "text": "Bad outcome today? Ask: with only what I knew then, would I choose the same again? If yes, that was a good decision with bad dice. Keep the process."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "决策日志",
+  "text": "今晚花两分钟写决策日志：做了什么决定、当时怎么想、预计会怎样。三个月后翻开，你会认识一个陌生又熟悉的自己。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Luck vs skill",
+  "text": "Sort today's wins: skill or luck? Credit the luck honestly, or you'll keep repeating the move and expecting the same coin to land."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "归因偏差",
+  "text": "别人失败你说TA不努力，自己失败你说时机不好？今晚用对自己的宽容理解一个人，再用对别人的严格审视一次自己。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Consistency trap",
+  "text": "Notice what you defended today out of pride rather than evidence. Sticking with a bad call isn't integrity — it's stubbornness with good PR."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "及时止损",
+  "text": "放弃不等于失败，止损是给未来腾位置。今晚想一件早该放下却一直拖着的事——课程、项目、关系，甚至一部烂剧。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Belief updating",
+  "text": "What did today prove wrong? If 'nothing', you either had a perfect day or weren't paying attention. Find one belief to nudge by 10%."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "吸收批评",
+  "text": "今天收到的批评先别急着破防。问：如果有三成是对的，是哪三成？把那三成拿走，剩下的还给对方。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Signal vs noise",
+  "text": "One bad day isn't a trend. Before you overhaul your strategy tonight, check: is this a pattern over weeks, or just a loud Tuesday?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "上场思维",
+  "text": "今天做了蠢事？恭喜，至少你在场上 🏀。不出手的球，命中率永远是零。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Loss aversion",
+  "text": "Still stewing over a small loss? Your brain weighs losses double. Do the honest math in dollars or minutes — it's usually smaller than the sulk."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "情绪化决策",
+  "text": "今天哪个决定是在情绪上头时做的？生气时回的消息、焦虑时下的单——标个红。下次同样情绪来时，先等十分钟。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Compounding patience",
+  "text": "No visible progress today? Compounding looks like nothing, then nothing, then everything. Judge the curve monthly, not daily. 📈"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "后视偏差",
+  "text": "“我早就知道”——事后诸葛亮是人类最爱的魔法 🔮。今晚诚实点：今天的结果，事前你真的猜到了吗？"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Close the tab",
+  "text": "Replaying a decision that's already made? If it's reversible, fix it tomorrow. If it's not, file the lesson and close the tab."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "适度复盘",
+  "text": "复盘是为了明天更好，不是为了今晚自虐。找到一条能改的写下来，剩下的交给睡眠 🌙"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Impulse audit",
+  "text": "Scan today's purchases: decisions or reactions? A 'deal' you didn't plan for isn't savings — it's spending with a discount sticker. 🏷️"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "订阅陷阱",
+  "text": "查查你的自动续费：有多少会员是“总有一天会用”？每个没用的订阅，都是每月向过去的冲动交租。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Calibration",
+  "text": "Calibration check: of the things you were '90% sure' about this week, did ~9 in 10 happen? If not, your 90% is really 60%. Adjust the dial."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "自信≠正确",
+  "text": "今天谁说服了你？是证据，还是TA的自信？声音大 ≠ 概率高，越笃定的人越值得多问一句“依据呢”。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Low floor",
+  "text": "Don't plan tomorrow as a hero. Pick one tiny, non-negotiable action you'll do even on a terrible day. A low floor beats a high ceiling."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "疲劳决策",
+  "text": "累的时候别做重大决定 😮‍💨。晚上十点想辞职、想分手、想清仓——先写下来，明早再看还想不想。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Opportunity cost",
+  "text": "Where did your best hours go today? Not your worst — your best. Those are the ones with the real price tag."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "陪伴的机会成本",
+  "text": "今晚想想：时间是花在让你变更好的人身上，还是只是花在熟悉的人身上？陪伴也有机会成本。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Cost of a weak yes",
+  "text": "Did you say yes today just to dodge an awkward no? Thirty seconds of awkward vs hours of resentful obligation. Tomorrow, practise one clean no."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "沉没成本·感情",
+  "text": "“都在一起这么多年了”——时间是用来参考的，不是用来绑架的 💔。如果今天第一次认识TA，你还会选吗？"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Luck humility",
+  "text": "Got lucky today? Enjoy it; don't build a strategy on it. Lucky streaks are how amateurs get confident right before the expensive lesson."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "过程指标",
+  "text": "今天别看结果分，看过程分：该打的电话打了吗？该问的问了吗？过程对了，结果迟早会来对账。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Greener grass",
+  "text": "Tonight's FOMO compares your real path to the other path's best-case fantasy. The road not taken always looks smooth — nobody ever drove it."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "满意即可",
+  "text": "今天的选择不完美？正常，完美选项只存在于下单之前 🛒。选了就好好用，别让“本可以更好”偷走你已拥有的。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Anchor check",
+  "text": "Did a number steer you today — a price, a salary, someone's 'everyone earns X'? Would you have chosen the same if you'd never heard it?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "参照系",
+  "text": "让你焦虑的往往不是生活，是比较对象。今晚换个参照系：跟一年前的自己比，而不是跟朋友圈里最亮的那个比。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Strategic quitting",
+  "text": "Quitting got a bad reputation from people who quit the wrong things. Quit the right thing early and you free up time for your hell-yeses."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "控制圈",
+  "text": "复盘分三栏：能控制的、能影响的、纯运气。第一栏负全责，第二栏下次多用力，第三栏——接受，然后翻篇。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "睡得着测试",
+  "text": "今晚的终极风控：你的钱、工作和计划，让你睡得着吗？睡不着说明仓位太重——不管是股票还是人生 😴"
+ }
+]

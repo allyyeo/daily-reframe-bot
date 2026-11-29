@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Mood ≠ forecast",
+  "text": "Mood isn't a forecast you have to obey. Feeling 'meh' at 5am predicts nothing about 5pm. Start anyway and let the day overrule your first impression."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Premeditation of setbacks",
+  "text": "Plan for one thing to go wrong today. Not doom — just a spare tire. You'll drive calmer knowing it's in the trunk. 🛞"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Spotlight effect",
+  "text": "Nobody is watching you as closely as you think. They're all starring in their own movie, worried about their own hair. So try the bold thing."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Internal scorecard",
+  "text": "Who's holding the scorecard for your day? If it's someone who doesn't know your goals, you're losing a game you never signed up for."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Systems over grit",
+  "text": "Growth isn't gritting your teeth harder. It's redesigning the day so you need less grit. Willpower is the backup generator, not the grid."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Ego is the enemy",
+  "text": "Ego wants to look good today. You want to get good. Different jobs — pick which boss you're working for."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Self-compassion",
+  "text": "Self-compassion isn't going soft. Athletes who forgive a miss recover faster for the next point. Be your own coach, not your own heckler."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Commentary vs play-by-play",
+  "text": "Catch yourself narrating today. 'I'm so bad at this' is commentary, not fact. Switch to play-by-play: 'Missed. Adjusting.'"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Masks",
+  "text": "Wear fewer masks today. Each one drains battery. Notice which room makes you perform — and which lets you just be. 🎭"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Worry vs planning",
+  "text": "Worry is planning with the steering wheel removed. If a thought doesn't end in a next step, it's just a loop with a soundtrack."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Fair comparison",
+  "text": "Comparison is someone's highlight reel vs your behind-the-scenes. Today, compete only with yesterday's you — finally a fair fight."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Inner critic",
+  "text": "Your inner critic has never once shipped anything. Let it comment from the bleachers, but don't hand it the pen."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Response vs reaction",
+  "text": "Between something happening and you responding, there's a gap. Today's mission: make the gap one breath wider. 🫁"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Meaning",
+  "text": "Boring task ahead? Ask what it's in service of. Bricks are dull; cathedrals aren't. Same brick."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Failure as data",
+  "text": "Treat today like a lab, not an exam. Labs expect failed experiments. Exams just make you sweat."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "停止内耗",
+  "text": "今天的头号敌人不是对手，是脑子里那个开了24小时会的你。\n会议纪要：先做，再想。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "评价体系向内",
+  "text": "裁判权别外包。你的价值要是由点赞数决定，那你的心情就归算法管了。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "精力预算",
+  "text": "不是每件事都要全力以赴。今天挑一件值得卷的，其余允许60分。精力是预算，不是许愿池。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "悖论整合",
+  "text": "谁说温柔就不能有棱角？今天试试：语气软一点，底线硬一点。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "认可依赖",
+  "text": "别对别人的认可恋爱脑。对方回个'嗯'你琢磨一上午，这上午就被白嫖了。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "自我对话",
+  "text": "你对自己说话的语气，敢不敢拿去对你最好的朋友说？不敢的话，今天先把内心弹幕调成友好模式。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "情绪坐副驾",
+  "text": "起床就不想上班？正常。情绪可以坐副驾，但别把方向盘给它。🚗"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "身份驱动",
+  "text": "别说'我在努力戒拖延'，试试'我是先动手的人'。身份一换，行为自己会跟上。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "最小行动",
+  "text": "焦虑的解药不是想清楚，是动起来。今天先做最小的那一步，五分钟就算赢。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "边界",
+  "text": "今天说一次'不'。不是冷漠，是给真正重要的事留座位。🪑"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "行动先于信心",
+  "text": "别等准备好再出发。'准备好'这种感觉，通常是出发之后才发货的。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "感恩不尴尬",
+  "text": "感恩不用搞得像颁奖词。早上想一件'还好有它'的小事：热水、wifi、没下雨。够了。☕"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "阴影投射",
+  "text": "你最受不了别人的那个点，可能正是你不允许自己有的。今天被谁惹毛了，顺便照照镜子。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "韧性",
+  "text": "韧性不是不倒，是倒了起得快。今天别追求零失误，追求快恢复。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "注意力主权",
+  "text": "别一睁眼就刷消息，那等于把今天第一份注意力白送给别人的焦虑。先给自己十分钟。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Emotions as data",
+  "text": "Anger is a notification, not an instruction. Read it — 'a boundary got crossed' — then decide. You don't have to click every pop-up."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pointless arguments",
+  "text": "Before you reply to win the argument, ask: what would winning actually get me? If the answer is 'a feeling', save your thumbs."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Problem vs fact of life",
+  "text": "Problem or fact of life? A problem has a solution. A fact of life (traffic, Mondays, your aunt) needs acceptance, not a strategy meeting."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "People-pleasing",
+  "text": "Saying yes to dodge 3 seconds of awkwardness often buys 3 weeks of resentment. Expensive trade."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Drafts folder",
+  "text": "Heated email? Write it, then don't send it. The drafts folder is where future-you thanks present-you. 📨"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Feedback filter",
+  "text": "When feedback stings, split 'is it true?' from 'was it said nicely?'. Rude truth is still free consulting."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Locus of control",
+  "text": "Stuck? Swap 'why is this happening to me' for 'what's one lever I can pull'. Victims analyze; players act."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Charitable story",
+  "text": "Someone cut you off in traffic? Invent a story where they're rushing to a hospital. Probably false, definitely better for your blood pressure."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Good enough",
+  "text": "Overthinking a text for 20 minutes? Send the 80% version. They'll read it in 4 seconds."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Rumination check",
+  "text": "Rumination check: have you thought this exact thought before today? Then you're not thinking, you're rewatching. Change the channel to action."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Your half",
+  "text": "You can't control how they take it. You can control how clearly you say it. Do your half well, let go of the other half."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Ownership",
+  "text": "The urge to explain why it wasn't your fault is strong. Try 'Good catch, fixing it.' Watch how fast the room trusts you."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Fear in a lab coat",
+  "text": "Decision paralysis is often fear wearing a lab coat. 'I need more data' — or do you need permission? Grant it."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Attention budget",
+  "text": "That one chat that drains you — you're allowed to mute it. Your attention is a limited edition, not an all-you-can-eat buffet."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Stress reappraisal",
+  "text": "Pounding heart before the presentation? Same chemistry as excitement. Say 'I'm excited' and steer it. ⚡"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "无效博弈",
+  "text": "和杠精辩论就像跟鸽子下棋：它把棋盘踩乱，还觉得自己赢了。🕊️ 及时退场也是段位。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "三秒间隙",
+  "text": "被当众挑刺，脸一热？先深呼吸三秒。三秒后说的话是你，三秒前说的话是你的杏仁核。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "讨好型人格",
+  "text": "别人一皱眉你就开始调整自己？你不是空调，不用随时给所有人调温度。🌡️"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "脑补",
+  "text": "对方已读不回，你脑补了十集连续剧。事实只有一个：还没回。其余都是你自编自导。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "求助是能力",
+  "text": "卡了两小时不敢问同事？面子省下来了，时间全赔进去了。求助是借力，不是认输。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "完美主义",
+  "text": "完美主义不是标准高，是怕被评价。先交一个能用的版本，比憋一个完美PPT强一百倍。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "允许情绪",
+  "text": "越说'别焦虑'越焦虑，像越说'别想粉红大象'🐘。不如承认：嗯，我有点慌。说出来，它就小一半。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "嫉妒即导航",
+  "text": "同事升职你酸了？酸是好事，它告诉你你想要什么。别拿它扎自己，拿它当导航。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "边界",
+  "text": "'我今天做不完'是一句完整的话，不需要附带八百字检讨。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "情绪排序",
+  "text": "开会被甩锅，第一反应想自证清白？先把事实摆桌上，情绪留到下班再处理。时序很重要。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "想三做一",
+  "text": "做一件事前想十种后果，那叫内耗。想三件，做一件，剩下的边做边改。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "控制二分",
+  "text": "你管不了别人怎么想你，就像管不了别人家的wifi密码。专心连自己的网。📶"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "人格面具",
+  "text": "职场人设可以有，但别演到下班还卸不了妆。人设是工具，不是你本人。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "冒名顶替",
+  "text": "冒名顶替综合症发作？会担心自己不够格的人，通常已经比不担心的人强了。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "负面偏差",
+  "text": "被一条差评毁了一中午？九十九条好评还在排队等你看呢。大脑偏爱坏消息，你可以不偏爱。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Repeating patterns",
+  "text": "Same script, different cast: if three different bosses all 'didn't appreciate you', check who's been in every episode. 🎬"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Worry audit",
+  "text": "Worry audit: write tonight's worry down. If there's a next step, schedule it. If not, it's not a plan — it's a podcast you never subscribed to."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Allowing emotions",
+  "text": "You don't have to feel fine to be fine. Let the sadness in, give it a chair, make it tea. Guests leave faster when you stop wrestling at the door. 🍵"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Decision vs outcome",
+  "text": "Grade today on decisions, not just outcomes. Good calls can meet bad luck — don't fire the decision for the dice."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Awareness first",
+  "text": "What did you do today purely to be liked? Not judging — just counting. Awareness comes before change."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Failure as receipt",
+  "text": "Failure isn't a verdict, it's a receipt. It shows what you paid and what you got. Read it, then file it."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Re-run channel",
+  "text": "Replaying an awkward moment from 2016? Your brain's re-run channel has terrible programming. Switch: what's one thing that went fine today?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Compound inward",
+  "text": "Stop investing in arguments that pay zero dividends. Every hour spent proving someone wrong is an hour not compounding on yourself."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Noticing speed",
+  "text": "The goal isn't to never get triggered. It's to notice faster. Noticed in 3 hours today? Next month, 3 minutes."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Guilt vs shame",
+  "text": "Guilt says 'I did a bad thing.' Shame says 'I am a bad thing.' Keep the guilt — it's useful. Return the shame to sender."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Letting go",
+  "text": "Letting go isn't giving up. It's putting down a bag you were never meant to carry this far. Your shoulders will thank you. 🎒"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Mudita",
+  "text": "When someone else wins, notice the little sting. Then say congrats anyway. Rooting for others makes you lighter, not smaller."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Load-bearing days",
+  "text": "Some days the win is just: you didn't make it worse. Count it. Not every day is a highlight — some are load-bearing."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Shipped gratitude",
+  "text": "End-of-day question: who made today easier? Send them one line of thanks. Gratitude is better shipped than stored."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Mood ≠ worth",
+  "text": "A bad mood is a bad mood, not a referendum on your worth. Weather passes; you're the sky."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Pattern purpose",
+  "text": "What's the thing you swore you'd stop doing — that you did again today? No shame. Just ask what it was protecting you from."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Strength includes softness",
+  "text": "Tired of being 'the strong one'? Strength includes saying 'I'm not okay'. Bridges flex on purpose — that's why they don't snap."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Bounce forward",
+  "text": "Resilience isn't bouncing back to who you were. It's bouncing forward with a slightly better map."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Shower arguments",
+  "text": "Still arguing in the shower with someone who isn't there? You've lost twice — once live, once in the reruns. 🚿"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Boundaries",
+  "text": "Boundaries only feel mean to the people who benefited from you having none."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Real rest",
+  "text": "Did you rest today, or just stop? Scrolling isn't recovery; it's work in a different font. Pick one real off-switch tonight."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Meaning compounds",
+  "text": "Meaning isn't one big moment; it piles up like interest. What small thing today would you be glad to repeat 1,000 times?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Inner judge off duty",
+  "text": "Your inner judge has been on duty all day. Give it the night off. Court reconvenes tomorrow — with fewer charges, hopefully. ⚖️"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Whose clock?",
+  "text": "The voice saying 'you should be further by now' — ask for its sources. Further than who? By whose clock?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Four-line diary",
+  "text": "Tonight's 3-minute review: what happened, how I felt, what I learned, what I'll try. Facts, feelings, lesson, action. Done."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "找漏洞不找背锅",
+  "text": "复盘别只问'谁的错'，问'哪里漏了'。找到背锅侠防不了下次翻车，找到漏洞才能。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "控制二分",
+  "text": "睡前把烦心事分两堆：'我能改的'和'天气'。第一堆写个明天的小动作，第二堆，晚安。🌙"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "情绪流动",
+  "text": "情绪不用打败，它会自己流走。像下雨，你只需要带伞，不用跟云吵架。☔"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "觉察潜意识",
+  "text": "没被看见的老毛病，会偷偷替你做决定，然后你管它叫'命'。今晚把它揪出来，命就变成选择了。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "戳中信念",
+  "text": "今天被谁一句话破防了？问问：是他说得太狠，还是正好戳中我心里本来就信的那句？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "讨好账单",
+  "text": "讨好型人格的日终账单：说了几个违心的'好'？每一个都在透支你。明天少签一张。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "糗事变段子",
+  "text": "今天搞砸的事，三年后会变成你的段子。提前笑一下也行。😂"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "情绪上头",
+  "text": "恋爱脑不只发生在恋爱里。对一件工作、一句评价上头，也算。今晚冷静问：它值得我这么多情绪吗？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "内耗下班",
+  "text": "内耗的本质：身体在躺，脑子在加班。今晚给脑子也打个卡下班。🛌"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "被讨厌的勇气",
+  "text": "你不需要每个人都喜欢你。人民币都有人不喜欢呢。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "过去只读",
+  "text": "睡前脑子里放'如果当时……'的回放？过去是只读文件，改不了。能编辑的只有明天。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "允许不够好",
+  "text": "允许自己今天不够好。允许本身就是力量，硬撑才最耗电。🔋"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "温和表达边界",
+  "text": "今天受委屈没吭声？不怪你。下次试试一句'我不太同意'——不吵架，只是在地图上标出你的边界。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "微小意义",
+  "text": "今天像在流水线上过完的？找一个瞬间，你觉得'这事有点意思'。意义不在远方，在这种小火苗里。🔥"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "累≠失败",
+  "text": "别把'我很累'当成'我很失败'。累是油箱空了，不是车坏了。加油就行。⛽"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "成长计数",
+  "text": "今天学到了什么，哪怕一点？成长不是打卡天数，是'哦，原来如此'的次数。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "放下控制",
+  "text": "你能做的是把种子种好，至于哪天开花，那是天气和时间的事。🌱"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "原谅过去的自己",
+  "text": "别跟过去的自己算账太狠。那时的你用的是那时的信息和能力。她已经尽力了。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "眼泪排水",
+  "text": "今天哭了？挺好。眼泪是情绪排水系统，憋着才会内涝。💧"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "社交电量",
+  "text": "不想说话不是孤僻，是社交电量见底。今晚静音，充电，不用解释。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "向内复利",
+  "text": "每天比昨天多懂一点自己，一年后是另一个物种。别人在吵架，你在升级。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "摘面具",
+  "text": "摘下面具你最怕什么？被嫌弃？其实真正喜欢你的人，喜欢的从来不是面具。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "装懂成本",
+  "text": "今天有没有因为怕显得笨而没问的问题？明天问出来。装懂的成本，比问一次高多了。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "应该vs想要",
+  "text": "今天说了几次'我应该更……'？把'应该'换成'我想'，听听哪个是真心的，哪个是别人塞给你的。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "焦虑透支",
+  "text": "焦虑是对未来的透支消费。今晚别提前还明天的账，明天的事有明天的你。"
+ }
+]

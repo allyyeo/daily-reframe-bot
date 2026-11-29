@@ -1,0 +1,656 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Systems > goals",
+  "text": "Goals are the destination; systems are the car. Plenty of people want Paris and own a bicycle with a flat tyre. 🚲 Today: tune the vehicle, not the dream."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "系统思维",
+  "text": "目标决定你想去哪，系统决定你真的会到哪。别再立flag了，先问：我每天的默认动作，会自动把我送到哪？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Perfectly designed system",
+  "text": "Your life is perfectly designed to get the results it's getting. Annoying? Yes. Useful? Very — it means the redesign is in your hands."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "环境设计",
+  "text": "自律是高配，环境是外挂。手机放客厅充电，比发誓“今晚不刷”靠谱一百倍 📱"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Defaults",
+  "text": "Most of your day runs on defaults you never chose. Rewrite one today — what's on your desk, what's in your fridge, what app opens first."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "规则>意志力",
+  "text": "意志力是手机电量，早上满格，晚上5%。把重要决定写成规则，别留给晚上那个快没电的你 🔋"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Friction design",
+  "text": "Want more of a behaviour? Make it downhill. Want less? Put a hill in front of it. Gym clothes on the chair; cookies on the top shelf behind the flour."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "结构决定行为",
+  "text": "人不是不想变好，是被结构困住。桌上永远堆着快递盒的人，不缺勤快，缺一个顺手的垃圾桶 📦"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Stocks & flows",
+  "text": "Your energy is a bathtub, not a mood. Staring at the water level fixes nothing — check the tap (sleep, food) and the drain (meetings, doomscrolling)."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "存量与流量",
+  "text": "存款是浴缸里的水，收入是水龙头，开销是下水口。只顾拧大龙头不堵漏，这澡永远洗不成 🛁"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Compounding",
+  "text": "Compounding is boring for four years and terrifying in year ten. Today's 1% won't feel like anything. That's how you know it's the real thing."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "复利系统",
+  "text": "复利的前提不是“多”，是“不中断”。今天哪怕只做5分钟，也比断更一周再爆肝强。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Leverage points",
+  "text": "Not all pushes are equal. Moving your desk 10 cm changes nothing; moving bedtime 30 minutes changes all of tomorrow. Where's your 30-minute lever today?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "杠杆点",
+  "text": "同样用力，推墙没用，推门才行。今天的待办里，哪一件做完能让另外三件自动变简单？先做它。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Margin of safety",
+  "text": "A schedule with zero slack isn't efficient, it's fragile. One late train and the dominoes fall. Leave a gap today — that's not laziness, it's engineering."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "冗余",
+  "text": "行程排满不叫高效，叫没留刹车距离 🚗 给今天留一段空白，专门接住意外。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Antifragility",
+  "text": "Muscles grow from tiny tears. Design today so small stresses make you stronger, not just tired: hard thing first, recovery built in."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "反脆弱",
+  "text": "温室里的花怕风，野草把风当健身 🌱 今天主动找一个小不舒服：问个蠢问题，发个不完美的初稿。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Process > outcome",
+  "text": "You can't control the score, only the swing. Judge today by the reps you did, not the scoreboard you can't touch yet."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "过程>结果",
+  "text": "结果是过去行为寄来的快递，今天下单，下个月才到。别天天守着快递柜，去下单 📮"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Emergence",
+  "text": "A traffic jam has no villain — just a thousand drivers each braking a little. Team chaos is often the same. Look for the pattern, not the culprit."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "涌现",
+  "text": "一群普通人，好规则下能变神队；一群牛人，烂规则下能变内耗大赛。先看规则，再看人。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Reinforcing loop",
+  "text": "Tired → skip workout → sleep worse → more tired. Loops spin both ways. Flip one link today and let the loop do the heavy lifting."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "增强回路",
+  "text": "越拖越焦虑，越焦虑越拖 🌀 破局不用大招：先做两分钟，让“做了”代替“焦虑”进入循环。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Balancing loop",
+  "text": "Thermostats don't argue with the weather; they keep nudging back to the setpoint. Your habits do too. What's your setpoint — and is it set too low?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "调节回路",
+  "text": "每次瘦两斤又弹回来？身体有恒温器，钱包也有。不是你不行，是设定值没改。今天先改一个默认：比如晚饭默认七分饱。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Limits to growth",
+  "text": "Every growth curve hits a ceiling — then pushing harder just bruises your head. When effort stops paying, stop flooring the gas and look for the handbrake."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "增长极限",
+  "text": "一个人干到顶，再加班也只是原地喘。这时候该找的不是鸡血，是天花板：时间？技能？授权？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "统筹兼顾",
+  "text": "统筹兼顾不是什么都要，是排好先后和并行。烧水的时候洗菜，就是最朴素的系统思维 ☕"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Identity as system",
+  "text": "Don't 'try to read more'. Become the person whose bag always has a book in it. Identity is just a system you live inside."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "顶维构规矩",
+  "text": "低手争对错，高手改规则。今天同一个问题第三次出现？别吵，写一条规则让它没有第四次。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Design for bad days",
+  "text": "Build your system for your worst day, not your best. If it only works when you're motivated, it's a mood, not a system."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Minimum viable system",
+  "text": "A system doesn't need a Notion empire. A sticky note plus a fixed time is a system. Give today's top task a when, where and what."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Change the inputs",
+  "text": "You don't get fit by checking the scale; you get fit by changing what goes in the cart. Change one input today, ignore the outputs for a week."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "时间延迟",
+  "text": "种树最尴尬的是前三年看不出在长。系统有延迟，别因为今天没结果就把苗拔出来看根 🌳"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Second-order thinking",
+  "text": "First order: 'This coffee wakes me up.' Second order: 'And wrecks tonight's sleep, so I'll need more coffee.' Ask 'and then what?' before every easy yes."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "系统vs个人",
+  "text": "同一个人，换个公司像换了个人。别急着给自己贴“我就是懒”的标签，先换个环境试试。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Bottleneck",
+  "text": "A chain is only as fast as its slowest link. Speeding up everything else just builds a bigger pile in front of it. Find the bottleneck before you 'optimize'."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "瓶颈",
+  "text": "团队效率=最慢那一环。前面三个人加班加点，最后卡在老板审批——这不叫努力，叫堆库存 📦"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Theory of constraints",
+  "text": "An hour saved at the bottleneck is an hour saved for the whole system. An hour saved anywhere else is a mirage. Where is the queue forming?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "约束思维",
+  "text": "看哪里在排队，就知道瓶颈在哪。全家早上总迟到？多半不是谁慢，是只有一个厕所 🚽"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Cobra effect",
+  "text": "Pay people for dead cobras and they'll start breeding cobras. 🐍 Before setting any reward — for kids, team, or yourself — ask how a clever lazy person would game it."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "眼镜蛇效应",
+  "text": "按代码行数考核程序员，你会收获很长很长很长的代码。考核什么，就会被“优化”什么。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Local optimization",
+  "text": "Sales hits target by promising features engineering can't build. Everyone wins their KPI; the company loses. Ask: whose loss is paying for my win?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "局部最优",
+  "text": "每个部门都完成了KPI，公司却在亏钱——局部最优，全局翻车。拍板前问一句：这对整体好吗？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Fixes that fail",
+  "text": "Painkillers for a stone in your shoe: works great until you walk. 👟 Is today's quick fix solving the problem or just muting the alarm?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "饮鸩止渴",
+  "text": "用信用卡还花呗，问题没解决，只是换个地方生利息 💳 快速解法先过一关：它会不会让下次更糟？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Shifting the burden",
+  "text": "Every time you swoop in to fix your team's mess, you train them to make messes you'll fix. Helpful today, dependency tomorrow."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "转移负担",
+  "text": "孩子作业一卡你就讲答案，他学会的不是数学，是“喊妈妈”。出手前想想：我在培养能力，还是培养依赖？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Escalation",
+  "text": "Two people each matching the other's tone +10% will be shouting within six messages. In an escalation loop, the winner is whoever stops matching first."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "恶性竞争",
+  "text": "你降价我也降，你加班我更卷，最后谁都没赢，只有电费赢了 ⚡ 能退出的循环，别硬撑。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Success to the successful",
+  "text": "The kid picked first gets more practice, so gets picked first again. Spot where an early lucky break is snowballing — for you, or against someone else."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "富者愈富",
+  "text": "资源会流向已经有资源的人：被表扬的人拿到好项目，再被表扬。想破局，先去抢一个小小的起点优势。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Delays & over-correction",
+  "text": "Shower too cold, crank it hot, scald, crank it cold. 🚿 When feedback is delayed, small moves plus patience beat big swings."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "变量互相放大",
+  "text": "出一次错就加一道审批，加着加着，流程比错误还贵。好的规则是做减法的艺术。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Subtract before adding",
+  "text": "Every new approval step feels like safety. Ten of them feel like a museum. Before adding a check, find one you can delete."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "激励结构",
+  "text": "嘴上说要团队合作，奖金却按个人排名发——员工不傻，他们听钱的 💰"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Structure > slogans",
+  "text": "Want people to collaborate? Skip the speech; give them a goal they can only hit together. Structure talks louder than posters."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "意外后果",
+  "text": "规定加班到九点才能报餐费，结果大家都坐到九点刷手机。你奖励的是“坐着”，不是“干活”。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Unintended consequences",
+  "text": "Ban phones at dinner and the kids inhale their food in four minutes to escape. Every rule has a side door — find it before they do."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "三阶效应",
+  "text": "一阶：外卖省时间。二阶：钱包变薄。三阶：厨艺归零，更离不开外卖。省下的到底是什么？🥡"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Third-order effects",
+  "text": "Cheap red-eye → save $80 → wrecked Monday → sloppy pitch → no deal. Run the chain three links out before you call it a bargain."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "利用率陷阱",
+  "text": "人人100%忙 = 高速公路堵满车，满是满了，就是不动。留点余量，系统才跑得起来。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Busy ≠ flowing",
+  "text": "Ask not 'is everyone busy?' but 'is work actually finishing?' A full kitchen with no plates leaving is a hobby, not a restaurant."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Leverage through templates",
+  "text": "Don't convince ten people one by one. Change the one template, form, or default they all use. Leverage is boring paperwork with superpowers."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "默认选项",
+  "text": "想让大家按时交报销？把截止日期塞进日历邀请，比群里@所有人三遍管用。设计默认，比催更省力。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Count the clicks",
+  "text": "If people keep not doing the thing, the thing is probably annoying to do. Count the steps. Remove two. Watch 'laziness' magically disappear."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "减少摩擦",
+  "text": "用户不填表不是懒，是表太长。把10个问题砍成3个，转化率会教你做人 📋"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Checklists > heroes",
+  "text": "Hire a hero and you get one save. Write a checklist and you get a thousand. Prefer the boring checklist."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "流程>英雄",
+  "text": "靠一个救火英雄撑着的团队，英雄一请假就着火 🔥 把他脑子里的东西写成清单。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Decide once",
+  "text": "Before deciding, ask: will this choice come back? If yes, don't decide — design a rule. Decide once, run forever."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "一次决策",
+  "text": "每天纠结午饭吃啥？定个“周一面、周二饭”的规则，把脑力留给真正值钱的决定 🍜"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Name the loop",
+  "text": "You nag because he withdraws; he withdraws because you nag. Neither is the villain — the loop is. Name the loop out loud and it loses half its power."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "What keeps creating it",
+  "text": "Same problem three times this month? That's not bad luck, it's a subscription. Find what keeps renewing it."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "什么在持续制造问题",
+  "text": "反复出现的问题不是意外，是系统在稳定输出。今晚别问“为什么又这样”，问“是什么一直在造成这样？”"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Fix the system, not the person",
+  "text": "When something breaks, 'who?' is the cheapest question and 'how did our setup allow this?' the valuable one. Blame is a dead end with a nice view."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "对事不对人",
+  "text": "找到背锅侠，问题不会消失，只会换个人再犯一次。复盘先找漏洞，再找人。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Rewrite the rules",
+  "text": "Don't just resolve to do better tomorrow. Change one rule tonight so tomorrow-you has no choice but to do better."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "重设规则",
+  "text": "今天的结果，是昨天规则的产物。想改写明天，今晚就改一条：比如“九点后不回工作消息”🌙"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Feedback speed",
+  "text": "Fast feedback, fast learning. A monthly review is a semester; a nightly one is a crash course. Shorten one feedback loop tonight."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "反馈回路",
+  "text": "一年复盘一次=一年只学一次。每晚花3分钟写“今天卡在哪”，一年就有365次升级机会。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Setup audit",
+  "text": "Where did you 'fail' today? Look closer: weakness, or a setup that made the wrong thing easy? Fix the setup, forgive the human."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "环境归因",
+  "text": "今晚又吃零食了？别骂自己没出息，零食就在你伸手能到的地方，换谁都输 🍪 明天把它挪远一米。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Respect the delay",
+  "text": "A week of effort and nothing changed? Check the delay before you trash the strategy. Bamboo spends years underground before it shoots up."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "延迟反馈",
+  "text": "努力三天就上秤，没变就放弃——这是被系统延迟骗了。给新习惯至少三周，再来审判它。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "5 Whys",
+  "text": "Late again. Why? Left late. Why? Hunting for keys. Why? Keys have no home. Fix: a hook by the door. 🔑 Keep asking 'why' until you hit something you can screw into a wall."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "五个为什么",
+  "text": "连问五个“为什么”，问到能动手改的那一层再停。大多数情绪问题底下，都压着一个流程问题。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Unintended outcomes",
+  "text": "Pick one decision from this week: what happened that you didn't intend? That's the system trying to teach you something."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "副作用复盘",
+  "text": "今天解决的问题，有没有顺手造出一个新问题？复盘不只看战果，也看副作用。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Grade the process",
+  "text": "Good decision, bad outcome: still a good decision. Bad decision, lucky outcome: that's a loan. Grade today on process, not the dice."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "运气vs实力",
+  "text": "赢了先别庆功，看看是系统赢的还是运气赢的。运气赢的局，下次会连本带利要回去。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Today's constraint",
+  "text": "What was today's real bottleneck — time, energy, one person, one decision? Tomorrow, guard that one thing like it's the only road out of town."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "瓶颈复盘",
+  "text": "今天卡最久的是哪一步？明天别平均用力，把最好的那段精力砸在这一步上。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Copy your best minutes",
+  "text": "Which 20 minutes moved the most today? Schedule more of that tomorrow, earlier. Your calendar should copy your best minutes."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "做减法",
+  "text": "今晚删掉一件“一直在做但没人在乎”的事。系统变好，很多时候靠减法 ✂️"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Rescue check",
+  "text": "Who did you rescue today? Did it make them stronger, or just make you needed? Sometimes the kindest system lets people struggle a little."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "冲突回路",
+  "text": "今天跟谁吵了？复盘不是论输赢，是看回路：我说了啥→他回了啥→我又加了什么码。下次在第二步踩刹车。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Single point of failure",
+  "text": "What single point of failure showed up today — one charger, one password, one person who 'just knows'? Add one backup tonight."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "单点故障",
+  "text": "全家只有你知道wifi密码和水电费怎么交？那你不是顶梁柱，是单点故障 ⚠️ 今晚写下来，分享出去。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Feed good loops",
+  "text": "Find one good loop you started today — a walk that helped you sleep, a reply that built trust. Feed it tomorrow. Loops grow where attention goes."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "良性循环",
+  "text": "今天有没有一件小事带来了连锁好事？早睡→早起→不慌。找到它，明天接着喂 🌱"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Always/never",
+  "text": "Said 'always' or 'never' in an argument today? You weren't describing the person — you were describing the loop you're both stuck in."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "结构>情绪",
+  "text": "关系里反复吵的事，很少是人坏，常常是结构坏：谁做饭谁洗碗没讲清，就会天天吵。今晚把分工定下来。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Lagging indicators",
+  "text": "Today's results are yesterday's habits reporting in. Tonight, don't edit the report — edit the habits."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "系统更新",
+  "text": "复盘的终点不是“下次注意”，是“下次怎么让它不可能发生”。“注意”会忘，规则不会。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Name the limit",
+  "text": "Working harder, same results? You may be pushing the growth engine when the real problem is the brake. Tonight, name the limit — out loud."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "余量复盘",
+  "text": "今天哪件事因为没留余量翻车了？明天在它前面塞15分钟缓冲。余量不是浪费，是保险 🛟"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Good days emerge",
+  "text": "A great day rarely comes from one big win; it emerges from a dozen small defaults going right. Which default carried today?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "统筹兼顾",
+  "text": "今天顾了工作，顾没顾身体和家人？系统思维不是单项第一，是整体不崩。明天先补上被冷落的那一格。"
+ }
+]

@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Incentives",
+  "text": "Today, before you ask \"why would they do that?\", ask \"what are they paid for?\" Most mysteries are just compensation plans in disguise. 💰"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Skin in the game",
+  "text": "Take advice from people who get hurt if they're wrong. Everyone else is a very confident weather app."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Goodhart's law",
+  "text": "Measure \"emails answered\" and you'll get fast, useless emails. Whatever you count today, you'll game. So count the thing you'd actually be proud of."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Revealed priorities",
+  "text": "Your calendar is your real résumé of values. Before preaching priorities today, open it: what would a stranger think you care about?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Principal-agent",
+  "text": "Anyone spending your money, time or reputation spends it a bit worse than you would. Not evil, just not their wallet. Where are you over-trusting today?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Experience ≠ structure",
+  "text": "Your experience of someone is a sample of one: you. Before deciding \"they're kind\", watch how they treat waiters, exes and people with nothing to offer."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Who benefits",
+  "text": "Every \"everyone knows\" was started by someone. When a belief feels obvious today, ask who first profited from you believing it."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Find the key",
+  "text": "Arguments don't open minds; keys do. Before persuading anyone today, find what they already want to believe, then show them the door is on that side. 🔑"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Hidden payer",
+  "text": "Free app, free dinner, free \"mentorship\"? Find the bill. Somebody is always paying, and sometimes the currency is you."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Cost of a promise",
+  "text": "Weigh promises by what they cost to make. \"I'll totally help!\" costs zero. \"I blocked Saturday for it\" costs a Saturday. Collect the expensive kind."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Repeated games",
+  "text": "People behave better when they'll see you again. In one-off deals, verify twice. In repeat games, trust compounds. Which game are you in today?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "BATNA / power",
+  "text": "In any deal, ask: what happens if nothing happens? Whoever is fine with \"nothing\" holds the power. Know your \"nothing\" before you walk in."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Hidden opponents",
+  "text": "Ask \"who loses if this works?\" Every proposal has a quiet opponent whose budget, status or comfort shrinks. Find them before they find your plan."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Mutual need",
+  "text": "Feelings are a consumable; mutual need is infrastructure. Want something to last? Make sure both sides still get something they'd miss. 🏗️"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Flattery detection",
+  "text": "Flattery is a loan with hidden interest. When praise arrives unusually early and fits your ego unusually well, check what's about to be asked."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Over-emphasis",
+  "text": "Mirror check: what do *you* keep repeating? \"I'm totally fine.\" \"I don't care what they think.\" What we repeat is what we're still negotiating with."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Unwatched character",
+  "text": "Want a character test that doesn't need a crisis? Ask what someone does when nobody will ever find out. Then ask it about yourself."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Status games",
+  "text": "People trade for money, but they go to war for status. When someone acts irrationally today, check what face they're protecting."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Self-incentives",
+  "text": "Plot twist: you run on incentives too. What are you rewarded for lately — likes, approval, avoiding conflict? You'll become whatever keeps paying."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "激励思维",
+  "text": "今天遇到想不通的事，别往人性想，往利益上想。九成谜题，答案都写在工资条上。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "谁受益谁推动",
+  "text": "一个规则谁在拼命推？谁推动，谁受益。先看推车的人，再决定上不上车 🚗"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "用结构看人",
+  "text": "今天看人换个问法：不是“他对我好不好”，而是“他这个人怎么运行”。情绪是天气，结构是气候。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "选择不骗人",
+  "text": "想知道一个人在乎什么，别听他说，看他把周末给了谁。时间分配表，是最诚实的情书 💌"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "投入才算数",
+  "text": "没有投入的表达，是低成本输出。像商场试吃，吃再多也不算请你吃饭 🍢"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "口号 vs 算盘",
+  "text": "口号是喊给别人听的，算盘是拨给自己用的。今天言行打架时，信行动，别信台词。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "画大饼识别",
+  "text": "今天谁给你画饼，先问三句：什么时候？能写下来吗？做不到怎么办？饼能回答就能吃，答不上来就是PPT 🥧"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "“为你好”",
+  "text": "“我都是为你好”——先别感动，看看对方站在哪。劝你别辞职的，可能正是你走了没人干活的那位。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "反复强调=心虚",
+  "text": "一个人反复强调什么，往往就最缺什么。天天说“我不在乎钱”的，AA的时候注意看 😏"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "借钱见人性",
+  "text": "借钱见人性，还钱见人品。借出去前先想好：这钱是投资、是礼物，还是一张看清人的门票 🎟️"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "沉默≠弱",
+  "text": "沉默的人不一定弱，可能只是在算。会议上最安静那位，常常是最后拍板的。今天少说两句，多看一会儿 👀"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "事前谈判",
+  "text": "分蛋糕的规则，要在蛋糕做好之前定。等香味飘出来再谈，每个人都觉得自己出力最多 🎂"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "利益对等",
+  "text": "长期合作靠的不是感情好，是双方都觉得没吃亏。一方一直在忍，关系就在倒计时 ⏳"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "利益面前打三折",
+  "text": "利益面前的话，打三折听。中介说“这房子马上就没了”，大概率下周还挂着 🏠"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "谈感情不谈钱",
+  "text": "老板一跟你谈情怀、谈“我们是一家人”，八成是为了不谈涨薪。情怀很好，但交不了房租。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "激励设计",
+  "text": "想让人做某件事？别讲道理，改激励。你奖励什么，就得到什么——包括你不想要的那部分。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "自我激励",
+  "text": "熬夜刷手机奖励自己“今天辛苦了”？这是拿利息还本金。今天给自己换一个不透支的奖励 📱"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "急的是卖家",
+  "text": "谁在喊“最后机会”，谁就是最需要你上车的人。急的不是你，是卖家 ⏰"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Show me the incentive",
+  "text": "Salesperson swears this plan is best for you? Ask sweetly: \"Which plan pays you the most commission?\" Then watch the eyebrows. 🤨"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Goodhart's law",
+  "text": "Team hit every KPI and the product still got worse? Congrats, you trained people to feed the dashboard, not the customer."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Sudden friendliness",
+  "text": "Someone who ghosted you for a year wants \"coffee to catch up\". Before you RSVP, check what you just became: promoted, single, or holding a referral link?"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Flattery vs feedback",
+  "text": "Real compliments describe what you did. Flattery describes who you are. \"Your deck was tight\" is feedback; \"you're a genius\" is a down payment."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pie-in-the-sky detector",
+  "text": "\"Equity, huge upside, we're like family\" usually translates to: lower salary. Ask for the vesting schedule and the cap table. Pie you can't slice is a picture of pie."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Skin in the game",
+  "text": "Ask the consultant: \"Would you put your own money in this?\" If the answer is a 12-slide pause, you have your answer."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Revealed preference",
+  "text": "\"I've just been so busy.\" Everyone's busy; busy is a priority list read aloud. You're on it or you're not. Plan accordingly."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Principal-agent",
+  "text": "Sell your house for $20k more and your agent earns maybe $300 extra. Sell it this week and they get paid now. Guess which one they'll nudge you toward."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Patterns > excuses",
+  "text": "Whoever \"forgets their wallet\" three times isn't forgetful; they're running a strategy. Bill splits are tiny character audits. 🧾"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pre-negotiation",
+  "text": "Most deals are decided before the meeting. Whoever writes the first draft of the agenda has already won half. Volunteer to write it."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "The unstated reason",
+  "text": "When someone gives you five reasons, the real one usually isn't on the list. Try: \"And what's the reason you didn't mention?\""
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Data has an owner",
+  "text": "Every stat came from someone who chose what to count. \"87% satisfaction\" — 87% of whom, asked how, by whom?"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Silence as leverage",
+  "text": "In a negotiation, state your number, then shut up. The next person to speak usually concedes. Silence isn't awkward; it's leverage."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Same act, different engine",
+  "text": "A coworker always helps you. Kindness, or building a record for their promo packet? Doesn't make it bad. Just know which one you're getting."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Conflict of interest",
+  "text": "Your friend selling courses / crypto / supplements thinks you'd be \"perfect for it\". You might be. You're also a commission. Both can be true. 💸"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "No-flaw red flag",
+  "text": "Ask what they'd change. If someone can't name a single flaw in their product, partner or plan, they're either selling or not looking."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Know the house",
+  "text": "Dating apps make money when you keep swiping, not when you leave happy. Know the house's incentive before blaming yourself for the odds. 🎰"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Diffused blame",
+  "text": "A meeting with no decision owner is a machine for spreading blame thin. Ask in the first minute: \"Who decides?\""
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "甲方翻译器",
+  "text": "甲方说“很简单，随便改改就行”，翻译：预算没有，期望很高。真简单的事，从来不需要强调简单。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看投入不看嘴",
+  "text": "他说爱你？看三件事：时间给不给，钱舍不舍得，麻烦愿不愿意担。三样都没有，那叫聊天，不叫恋爱 💔"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "功劳搬运工",
+  "text": "开会时谁最积极复述你的方案？恭喜，遇到“功劳搬运工”了。下次方案先发邮件，抄送老板 📧"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看预算不看口号",
+  "text": "公司天天喊“员工是最宝贵的财富”，裁员名单却比年终奖先到。看钱花在哪，就知道什么真宝贵。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "足够痛才会变",
+  "text": "劝朋友分手？省省吧。他没痛够，你说一百遍都是噪音；痛够了，一句话都不用。你能做的是陪着，等他自己到点。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "别被贱卖",
+  "text": "被利用不可怕，说明你有用。可怕的是被贱卖——帮同事做三个月PPT，换来一句“你人真好”。好人卡不能抵房租 🃏"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "利益相关声明",
+  "text": "销售说“这款我自己也在用”，问一句：“那你买的时候拿员工价了吗？” 利益相关声明，比产品说明书重要。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "借钱看理由",
+  "text": "朋友找你借钱，先听理由的长度。理由越长越曲折，还款日期越模糊。真急的人，一般说得很短 💸"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "考核决定行为",
+  "text": "考核看工时，大家就比谁走得晚；考核看结果，大家才开始想办法。你看到的“卷”，多半是考核表写出来的。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "话多≠强",
+  "text": "群里嗓门最大的，不一定最有话语权。真有筹码的人说话往往很慢，因为不怕你走。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看退场",
+  "text": "离职时狂骂前公司的人，进你公司时也是这么说上一家的。看人怎么退场，就知道他以后怎么对你。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "危难见原稿",
+  "text": "项目翻车那天信息量最大：谁在甩锅，谁在补位，谁突然消失。存个档，比年会合影有用 📸"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "嘴上标准 vs 心里标准",
+  "text": "相亲对象说“我不看条件，只看感觉”，下一句问你房子买在哪。嘴上的标准和心里的标准，从来不是同一张表 😂"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "委托代理",
+  "text": "装修队按天收钱，别指望他赶工期；按项目包干，别指望他用好料。你怎么付钱，决定他怎么干活 🔨"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看谁扛箱子",
+  "text": "想知道谁真当你是朋友？看你搬家那天谁来了。点赞的有一百个，扛箱子的就两三个 📦"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "锚定",
+  "text": "谈薪时HR问“你期望多少”，别急着先报。谁先报数谁定锚——除非你的锚高到让他倒吸一口气。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "职场PUA识别",
+  "text": "领导说“这是锻炼你的机会”，先问：锻炼完给什么？只有锻炼没有回报的，叫免费劳动力，不叫机会 🏋️"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "同样行为不同结构",
+  "text": "同样是加班到深夜，有人在拼前途，有人只是不想回家。别看到同样的行为就套同样的人设，先问为什么。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "请客是预付款",
+  "text": "饭局上抢着买单的，有的是大方，有的是在买一句“下次你欠我”。请客不是免费的，是预付款 🍽️"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Incentive review",
+  "text": "Review today's annoyances: who bugged you, and what were they rewarded for? Most villains are just people following their bonus structure."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Track record > title",
+  "text": "Did you trust a credential over a track record today? Titles are what people were given; track records are what they did. Hire, date and invest by the second."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Feelings ≠ facts",
+  "text": "\"I felt ignored\" is real data about you. \"They ignored me\" is a claim about them. Separate the two before you send that text."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Promise audit",
+  "text": "Count the promises you made today. Which were cheap to say and expensive to keep? Cancel the fakes now — cheaper than breaking them later."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Loud ≠ important",
+  "text": "Did you confuse loud with important today? Drama and outrage always feel urgent. The quiet line items are the ones moving your life."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Exchange rates",
+  "text": "Someone over-promised to you today? Don't get mad, update the exchange rate. Their \"definitely\" now converts to \"maybe\" in your ledger. 📒"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Character vs incentive",
+  "text": "If someone let you down today, ask: character or incentive? Fix incentives with structure. For character, update the file and move on."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Who gets a vote",
+  "text": "Your harshest critic today — skin in your game, or a spectator in the cheap seats? Only one of them gets a vote. 🎟️"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Exits as references",
+  "text": "Who left your life gracefully this year, and who slammed doors? Keep the graceful ones' numbers. Exits are references you didn't have to ask for."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Over-explaining",
+  "text": "Did you hold your ground or explain yourself five times? Over-explaining is asking permission. Tomorrow: say it once, let the silence work."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Relationship ledger",
+  "text": "In each close relationship: what do they get from you, what do you get from them? \"Nothing, we just love each other\" is sweet, and usually means someone's quietly paying."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Goodhart on yourself",
+  "text": "Hit your step goal by pacing the kitchen at 11pm? You optimised the number, not the health. Which of your goals has become a scoreboard you game?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Structure > reminders",
+  "text": "What did you try to fix with willpower today that needs a structure? Reminders fail; defaults work. Put the gym bag by the door, not the guilt in your head."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Defensiveness map",
+  "text": "Someone got defensive today? That's the spot where they think they're losing something. Next time, ask what — instead of digging there with a spoon."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Being underestimated",
+  "text": "Underestimated today? Free information. People show their real hand to those they think can't read it. 🃏"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Nice ≠ on your side",
+  "text": "Did you mistake politeness for alliance today? Nice isn't the same as on your side. Notice who acts for you when it costs them something."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Liking ≠ agreeing",
+  "text": "Did you agree with someone today because they were right, or because you liked them? Liking is a great reason for dinner, a bad reason to sign anything."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Don't debate a paycheck",
+  "text": "Lost an argument today? Maybe their job depends on not understanding your point. Never debate someone's paycheck; change the incentive or walk. 🧾"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "崩溃有账期",
+  "text": "今天谁“突然”炸了？没有哪根稻草特别重，是账单拖太久。复盘别只看爆点，往前翻几页欠账。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "事实 vs 立场",
+  "text": "今天被哪句话破防了？先拆开：他是在说事实，还是在说立场？立场的话听听就好，不用往心里存档。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "时间=价值观",
+  "text": "今天的时间都给了谁？重要的人只分到边角料，不重要的人拿走了黄金时段——时间分配，才是你的真实价值观。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "高帽识别",
+  "text": "今天有没有被夸着夸着就答应了什么？回想一下：对方是在夸你，还是在给你戴高帽，方便你自己扛活 🎩"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "看放弃了什么",
+  "text": "别问“他到底爱不爱我”，问“他为我放弃过什么”。没放弃过任何东西的爱，是嘴上的爱：不收费，也不退款。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "赢对错输结果",
+  "text": "今天争赢了吗？赢了对错、输了合作，叫“口嗨一时爽”。下次先问：我要的是赢，还是结果？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "冷淡≠否定你",
+  "text": "今天有人对你冷淡，先别内耗。可能只是你今天对他没用。没用不是罪，那是他的算法，不是你的价值。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "你不是他的痛",
+  "text": "想改变一个人又失败了？正常。人只在足够痛或足够想要时才变。你既不是他的痛，也不是他的欲望，别把自己累垮。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "你的驱动键",
+  "text": "今天做的事，是被什么驱动的？怕被骂、想被夸，还是真的想做？知道自己的按钮在哪，才不会被人一按一个准 🎮"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "热闹=接盘",
+  "text": "今天有没有被“大家都在买”带跑？热闹的地方机会不多，接盘侠很多。冷静一晚，明天还想要再说。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "单向信息流",
+  "text": "今天谁一直在问你、自己却很少说？信息只往一个方向流的关系，不是交流，是采集。下次对等交换 🔁"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "讨好是隐形消费",
+  "text": "回顾今天：有没有哪个决定是因为怕得罪人才做的？讨好是一种隐形消费，每次都刷你自己的卡 💳"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "沉默≠同意",
+  "text": "今天谁沉默了？别默认他认同。可能是不同意、在观望，或者懒得吵。沉默是未读，不是已同意 ✅"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "过滤语气",
+  "text": "今天被谁的语气带偏了？语气是表演，内容才是信息。下次先把语气滤掉，再听他到底说了啥。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "上头期不签字",
+  "text": "今天谁让你特别上头？兴奋的时候别签字、别转账、别表白。上头期做的决定，冷静期都要还 🧊"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "说出口的期待",
+  "text": "今天有没有用“他应该懂”来要求别人？没说出口的期待，等于没写进合同的条款。明天直接说。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "道歉 vs 改变",
+  "text": "今天给了谁“第二次机会”？复盘一下：他是改了，还是只是道歉更熟练了？道歉是话术，改变是行为。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "看他对谁好",
+  "text": "今天看到谁对服务员很凶却对你很客气？别庆幸。他对你好是因为你有用，对服务员的态度才是出厂设置。"
+ }
+]

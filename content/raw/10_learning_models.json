@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Latticework of mental models",
+  "text": "A man with a hammer sees nails. A man with one mental model sees his one model everywhere. 🔨\nToday, look at one problem through a lens you don't usually use: incentives, physics, biology, or plain math."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Circle of competence",
+  "text": "Your circle of competence isn't about size, it's about knowing where the edge is. Before any decision today ask: am I inside, outside, or bluffing on the border?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Fundamentals",
+  "text": "Everyone wants the secret technique. The secret is that the boring basics, done on a Tuesday when nobody's watching, ARE the technique."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Compounding knowledge",
+  "text": "Knowledge compounds like interest, but only if you don't withdraw it all as trivia. Pick one idea today and connect it to something you already know. That's the interest payment."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Lindy effect",
+  "text": "New book vs. a 50-year-old book still in print? Bet on the old one. Time is the toughest editor. Read one 'old' thing today."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Pareto of your life",
+  "text": "20% of your activities make 80% of your good days. Do you actually know which 20%? Name three. Protect them like a dragon guards gold. 🐉"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Deliberate practice",
+  "text": "Ten years of the same year isn't ten years of experience. Today, find the one bit of your work you avoid because you're bad at it. That's the practice."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Career clover",
+  "text": "Interest without skill = hobby. Skill without demand = museum piece. Demand without interest = burnout with a salary. Aim for the overlap of all three. ☘️"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Value thinking",
+  "text": "Quick test for any project: would a stranger pay for this, with money or with time? If not, it might be homework you set for yourself."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Small iterations",
+  "text": "A big plan is a guess with a fancy outfit. Run a small version today, get real data, then decide. Ship the sketch, not the masterpiece."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Curiosity over judgment",
+  "text": "Swap 'that's dumb' for 'huh, why would a smart person do that?' It costs nothing, and half the time you learn something nobody else noticed."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Strong opinions, loosely held",
+  "text": "Hold your views like a cup of coffee, not like a hostage. Firm enough to act on, loose enough to put down when the evidence gets hot. ☕"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Unlearning",
+  "text": "Some of what got you here is exactly what's keeping you here. Which old rule of yours is past its expiry date? Check the label today."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Writing to think",
+  "text": "If you can't write it in one clear paragraph, you don't think it yet, you just feel it. Write today's biggest decision down before you make it."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Feynman technique",
+  "text": "Explain it to a 12-year-old. Wherever you start saying 'basically, it's complicated', that's exactly where your understanding has a hole."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Inversion for learning",
+  "text": "Instead of 'how do I get great at this?', ask 'how would I guarantee staying mediocre?' Then quietly stop doing those things."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Learning curve",
+  "text": "The beginner's curve is steep and fun. The middle is flat and boring. Most people quit right where the next jump was about to start. Plan for the boring middle."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Stealing playbooks",
+  "text": "Copy your mentor's methods, not their outfit. Ask what problem each habit solves for THEM, then check if you even have that problem."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Reading vs applying",
+  "text": "Reading 50 books a year is a flex. Changing one behaviour from one book is a skill. What's your one change from the last thing you read?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "模型名≠会用",
+  "text": "收藏了100个思维模型 ≠ 会思考。就像收藏了100个健身视频，腹肌还是在冬眠 😴\n今天只挑一个，用在一件真事上。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "能力圈",
+  "text": "能力圈不怕小，怕的是你不知道边界在哪。今天每做一个判断，先问一句：这事我是真懂，还是只是看过几条短视频？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "冰山模型",
+  "text": "别人看到的是你的技能，决定上限的是水面下的价值观和思维方式。技能会过时，判断力不会。今天练练水下的那部分 🧊"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "职业三叶草",
+  "text": "喜欢但不擅长，是爱好；擅长但没人要，是情怀；有人要但你讨厌，是上班如上坟。三片叶子重叠的地方，才是你的赛道 ☘️"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "价值思维",
+  "text": "做之前先问：有人愿意为这个付钱吗？付钱，或者付时间。没人买单的努力，大概率只是给自己布置的作业。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "二八法则",
+  "text": "你每天80%的成果，来自20%的事。今天上午先干那20%，剩下的事自己会排队。别把精华时间喂给回邮件。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "林迪效应",
+  "text": "活了50年还有人读的书，大概率还能再火50年。新书是网红，老书是常青树 🌳 今天读点'老东西'。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "费曼学习法",
+  "text": "想知道自己懂没懂？讲给你妈听。讲到'反正就是那样'的地方，就是你知识的漏洞。教，是最狠的考试。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "拆解思维",
+  "text": "'我不行'是一句情绪，不是一个诊断。拆开看：卡在信息？技能？时间？还是不敢？问清楚'究竟卡在哪'，问题就小了一半。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "小步迭代",
+  "text": "完美计划写三个月，不如粗糙版本跑三天。先上线，再优化。大饼画得再圆，也不能当饭吃 🥞"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "刻意练习",
+  "text": "每天弹熟悉的曲子叫娱乐，专挑卡壳的那几小节练才叫练习。今天找出你最想绕开的那一块，就从它开始。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "基本功",
+  "text": "人人都想要秘籍，其实秘籍就是没人看的时候也把基本功做完。高手的'绝招'，往往是你嫌无聊跳过的那一章。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "知识复利",
+  "text": "知识是有复利的，前提是你别每天清零。今天学的东西，跟一件旧知识连起来，这就是利息到账 💰"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "好奇心",
+  "text": "把'这也太蠢了吧'换成'聪明人为什么会这么做？'。前一句让你爽一秒，后一句让你多懂一点。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "人生二八",
+  "text": "你生活里有20%的人和事，贡献了80%的快乐，也有20%贡献了80%的内耗。今天就认出这两组，一个多给时间，一个少给。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "向高手偷师",
+  "text": "偷师要偷'为什么'，别只偷'怎么做'。大佬5点起床，是因为他要避开会议；你5点起床，可能只是更困。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "主动遗忘",
+  "text": "有些让你走到今天的习惯，正是让你停在今天的原因。今天检查一下：哪条老规则该过期了？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "书写即思考",
+  "text": "想不清楚的时候，别再在脑子里绕圈了，写下来。写不出来的想法，多半还没想明白，只是情绪在开会。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "What would I tell a friend?",
+  "text": "Stuck on a decision? Pretend your best friend just described this exact situation to you. You'd give clear advice in ten seconds. Take it. 🫶"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Dunning-Kruger",
+  "text": "The person most confident in the meeting has often read one article. The real expert says 'it depends'. Notice who's certain, then notice who's informed."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Regression to the mean",
+  "text": "Your best-ever week will probably be followed by a more normal one. That's not decline, it's statistics. Don't panic, and don't change the strategy over one data point."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Circle of competence",
+  "text": "Got advice from someone brilliant? Check if it's inside their circle. A genius surgeon giving stock tips is just a guy with an opinion and a nice watch."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Bottleneck",
+  "text": "'I'm bad at this' is a fog. 'I freeze at the second slide' is a target. Shrink your problem until it's specific enough to fix before dinner."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Feedback loop",
+  "text": "Effort without feedback is jogging in the dark. Ask for one piece of feedback today, ideally from the person least likely to sugarcoat it."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pareto",
+  "text": "Spending 80% of the time polishing the last 20% nobody will notice? Ship at 'good enough', then spend that saved time on what actually moves the needle."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Model selection",
+  "text": "Before solving, ask what KIND of problem this is. Incentive problem? Bottleneck problem? Probability problem? The right label does half the work."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Strong opinions, loosely held",
+  "text": "Losing an argument is the cheapest education there is. Next time you're proven wrong, say 'oh, nice' and collect the upgrade."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Teach to learn",
+  "text": "Got a concept you half understand? Explain it to a colleague over lunch. Their confused face is free, honest peer review. 🥪"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Small bets",
+  "text": "Can't decide between two paths? Don't think harder, test cheaper. A one-week trial beats a one-month debate in your head."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Value thinking",
+  "text": "Busy is not the same as valuable. Look at your to-do list: which item would someone actually thank you for? Do that one first."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Unknown unknowns",
+  "text": "The fastest way to learn a new field: ask an expert 'what do beginners always get wrong?' One question, years of mistakes skipped."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Lindy effect",
+  "text": "New productivity app promising to change your life? Check back in five years. The pen and the calendar are still here after centuries. ✏️"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Expectation gap",
+  "text": "Before you start any task, write your guess: time, result, difficulty. The gap between guess and reality is where all your learning hides."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Reading vs applying",
+  "text": "Don't finish the book before trying the idea. Test chapter 2 on Monday. A half-read book you used beats a finished one you forgot."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Mentors",
+  "text": "You don't need one perfect mentor. Assemble a board: one person for craft, one for money, one for sanity. Steal a different playbook from each."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Latticework",
+  "text": "Stuck? Borrow from another field. Ask how a chef, a coach, or an ecologist would handle this. Cross-pollination is how weird good ideas are born. 🐝"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "达克效应",
+  "text": "会议上最笃定的人，可能只看过一篇公众号。真懂的人反而爱说'看情况'。听谁的之前，先分清谁是自信，谁是有料。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "均值回归",
+  "text": "这个月业绩爆表，下个月回落一点？别慌，不是你变菜了，是统计学在上班。别因为一个数据点就推翻整套打法。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "拆解思维",
+  "text": "老板说'这个方案不行'，别直接破防。追问一句：具体是哪一部分不行？模糊的否定没法改，具体的问题才能修。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "换位提问",
+  "text": "纠结半天？假装是闺蜜在跟你吐槽同一件事，你会怎么劝她？十秒钟就有答案了。对别人清醒，对自己恋爱脑，正常，但可以借来用。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "反馈思维",
+  "text": "今天主动要一条反馈，最好找那个最不会说客套话的人。夸奖让你舒服，批评让你升级。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "能力圈",
+  "text": "大佬说的话，先看在不在他的能力圈里。顶级医生推荐股票，本质上就是一个戴着好表的路人。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "二八法则",
+  "text": "把80%的时间花在没人在意的20%细节上？先交付'够好'的版本，省下的时间去干真正有人看的事。完美主义是拖延的高级马甲。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "低成本验证",
+  "text": "两条路选不出来？别想了，试一试。一周的小测试，胜过脑子里一个月的辩论赛。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "偷师",
+  "text": "请教高手只问一句就够了：'新手最常犯的错是什么？'一个问题，帮你省下几年踩坑费。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "预期差",
+  "text": "做事前先写下你的预判：要多久、什么结果。做完对比一下，预期和现实的差距，就是你最值钱的学费。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "以教促学",
+  "text": "半懂不懂的东西，午饭时讲给同事听。对方一脸懵的表情，就是免费又诚实的审稿意见 🍱"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "价值思维",
+  "text": "忙 ≠ 有价值。看看你的待办清单：哪件事做完，会有人真心说谢谢？先做那件。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "跨界思维",
+  "text": "卡住了就去别的行业借答案：厨师会怎么做？教练会怎么做？很多好点子，都是从隔壁偷来的。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "学以致用",
+  "text": "书不用读完才开始用。第二章的方法，周一就试。用过的半本书，胜过读完就忘的十本。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "问题定性",
+  "text": "解题之前先问：这是个什么类型的问题？激励问题、瓶颈问题，还是概率问题？问题贴对标签，就解决了一半。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "好奇心",
+  "text": "同事做法跟你不一样？先别急着吐槽，问问'你怎么想到这么做的？'。评判让你赢一次嘴仗，好奇让你多一个招式。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "决策日志",
+  "text": "做重要决定时写下三件事：我知道什么、我预期什么、我当时的心情。以后复盘就不会被'我早就知道'的记忆骗了。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "小步迭代",
+  "text": "方案改了八版还没给人看？别闭门造车了。先发一个丑的版本出去，真实的反馈比你脑补的强一百倍。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Keep / Start / Stop",
+  "text": "Three-line review tonight: one thing to KEEP, one to START, one to STOP. Takes two minutes, beats a week of vague 'I should do better'."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Attribution bias",
+  "text": "Wins: 'my brilliant strategy.' Losses: 'bad luck, bad timing.' Funny how that works. Tonight, flip it once: what part of today's win was luck? 🎲"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Expectation vs reality",
+  "text": "Don't just ask 'how did it go?' Ask 'how did it go versus what I expected?' The gap is the lesson; the result is just the score."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Effort vs feedback",
+  "text": "Did you work hard today, or did you just feel busy? Effort that nobody measured is a gym selfie without the workout."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Process vs outcome",
+  "text": "Good decision, bad outcome happens. Bad decision, good outcome also happens, and it's more dangerous. Judge today's choices by what you knew at the time."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Plateau",
+  "text": "Feel stuck on a plateau? Plateaus are where skill quietly reorganises before the next jump. Keep showing up. The staircase isn't broken, it's loading."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Self-correction",
+  "text": "The superpower isn't being right. It's noticing you're wrong faster than everyone else. What did you correct today, even something tiny?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Four-line journal",
+  "text": "Tonight, four lines: what happened, how I felt, what I learned, what I'll do tomorrow. Facts, feelings, lessons, action. That's a full 复盘 in 90 seconds."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Regression to the mean",
+  "text": "Terrible day? It's probably an outlier, not your new normal. Don't rebuild your whole life over one bad Tuesday."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Dunning-Kruger",
+  "text": "Felt dumb today learning something new? Great. That's what leaving the 'peak of overconfidence' feels like. Confusion is a progress bar."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Fundamentals check",
+  "text": "Before blaming strategy, check basics. Did you sleep? Eat? Prepare? Most 'complex' failures are boring fundamentals in disguise. 😴"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Feynman review",
+  "text": "Explain what you learned today in two sentences, as if to a curious kid. If you can't, you didn't learn it, you just watched it happen."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Unlearning",
+  "text": "What did you believe this morning that you doubt tonight? If the answer is 'nothing', either you were perfect or you weren't paying attention."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Circle of competence",
+  "text": "Where today did you act confident outside your circle? No shame, just mark the map. Knowing your edges is how the circle grows."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Small iteration",
+  "text": "Don't plan a new you for tomorrow. Plan one 1% tweak. Big resolutions die by Thursday; small tweaks quietly compound."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Pareto review",
+  "text": "Look back at today: which 20% of your hours made 80% of the progress? Tomorrow, schedule those first, before the world gets a vote."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Writing to think",
+  "text": "Can't stop replaying a conversation? Write it down. Thoughts loop in your head but lie flat on paper, where you can finally see them clearly. 📝"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Curiosity over judgment",
+  "text": "Replace 'why am I like this?' with 'interesting, what triggered that?' Same question, but one is a courtroom and the other is a lab. 🔬"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "复盘",
+  "text": "复盘不是开批斗会，是给明天写攻略。今晚三句话：保留什么、开始什么、停止什么。别骂自己，改版本就行。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "归因偏差",
+  "text": "赢了是'我牛'，输了是'运气差'。这套操作谁都熟。今晚反着来一次：今天的好结果里，有几分是运气？🎲"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "自我感动",
+  "text": "今天是真在进步，还是在自我感动？熬到凌晨不等于有产出，就像在健身房只拍照不练腿 🏋️ 问问：有反馈吗？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "GRAI复盘",
+  "text": "GRAI四步走：目标是啥？结果如何？差距原因？下次怎么改？目标和结果中间那条缝，就是你最值钱的学费。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "四行日记",
+  "text": "今晚写四行：事实、情绪、收获、行动。别写成小作文，四行就够。坚持一个月，你会认识一个更清醒的自己。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "平台期",
+  "text": "感觉卡在平台期？那是能力在后台重组，准备下一次跳跃。楼梯没坏，只是在加载中 ⏳ 继续出现就行。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "自我纠错",
+  "text": "真正的超能力不是永远正确，而是比别人更快发现自己错了。今天你纠正了什么？再小的也算。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "过程vs结果",
+  "text": "决策对了结果不好，是常有的事；决策错了结果却好，更危险，因为你会再犯。今晚按'当时知道的信息'给自己打分。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "均值回归",
+  "text": "今天特别糟？大概率只是个离群值，不是你的新常态。别因为一个烂周二就推翻整个人生。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "达克效应",
+  "text": "今天学新东西觉得自己好笨？恭喜，说明你正从'愚昧之巅'往下走。迷茫，其实是进度条。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "基本功检查",
+  "text": "先别怪策略，查查基本功：睡够了吗？吃饭了吗？准备了吗？很多'复杂'的失败，其实是基本功没做到位。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "费曼复盘",
+  "text": "用两句话说清楚今天学到了什么，就像讲给小朋友听。说不出来，就是没学会，只是看过。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "KISS复盘",
+  "text": "KISS复盘法：Keep保持、Improve改进、Stop停止、Start开始。四个格子填完，今天就没白过。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "知行合一",
+  "text": "今天读到的道理，用上了几个？知道一堆道理还过不好一生，往往不是道理不对，是只收藏没执行。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "能力圈",
+  "text": "今天有没有在能力圈外硬撑着装懂？不丢人，标记一下就好。知道自己的边界，能力圈才会长大。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "人生二八",
+  "text": "回头看今天：哪20%的时间带来了80%的进展？明天先把这段时间锁死，别让别人先排进你的日程。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "主动遗忘",
+  "text": "今早还深信不疑、今晚开始怀疑的事，有吗？如果一件都没有，要么你今天很完美，要么你没在认真看。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "内耗vs好奇",
+  "text": "把'我怎么又这样'换成'有意思，是什么触发了我？'。同一个问题，一个是审判庭，一个是实验室 🔬"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "小步改进",
+  "text": "别给明天的自己定'脱胎换骨'计划，定一个1%的小改动就够。大决心活不过周四，小改动才会悄悄复利。"
+ }
+]

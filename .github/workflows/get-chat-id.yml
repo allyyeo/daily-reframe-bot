@@ -1,0 +1,15 @@
+name: Find my Telegram chat ID
+
+# Run manually AFTER you've pressed "Start" (or sent "hi") to your bot.
+on: workflow_dispatch
+
+jobs:
+  chat-id:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List chats that messaged the bot
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -s "https://api.telegram.org/bot${TOKEN}/getUpdates" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); ids={(u.get('message') or u.get('my_chat_member') or {}).get('chat',{}).get('id'):(u.get('message') or u.get('my_chat_member') or {}).get('chat',{}).get('first_name') for u in d.get('result',[])}; print(d if not d.get('ok') else ('No messages yet - send hi to your bot first' if not ids else '\n'.join(f'CHAT ID: {k}  ({v})' for k,v in ids.items() if k)))"

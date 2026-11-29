@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "25-5 rule",
+  "text": "List 25 goals. Circle 5. The other 20 aren't your backup plan — they're your most charming saboteurs. The 'good' ones steal more than the bad ones ever could."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "四象限",
+  "text": "紧急的事会尖叫，重要的事只会默默等你。\n今天先喂那个不吵不闹的——它才是三年后的你。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Energy budgeting",
+  "text": "You don't have 8 hours today. You have maybe 3 hours of good brain. Spend them like cash, not like air. 💵"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "黄金时段",
+  "text": "早上的脑子是现磨咖啡，下午是速溶 ☕ 别拿现磨的去回消息。\n今天最难的那件事，放进最清醒的那一小时。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Identity-based habits",
+  "text": "Don't 'try to write more.' Be a writer who writes today. Goals ask 'what do I want?' Identity asks 'who would do this anyway?'"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "三八理论",
+  "text": "8小时工作大家差不多，8小时睡觉也差不多。真正拉开差距的，是下班后那8小时去了哪——追剧，还是给未来存钱？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "2-minute rule",
+  "text": "Starting is the expensive part; continuing is on sale. Today's deal: just open the file. Two minutes. Future-you will take it from there."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "执行力",
+  "text": "减肥的答案：少吃多动。发财的答案：多赚少花。\n答案都免费，执行才收费。今天少找一个答案，多做一次。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Compounding",
+  "text": "1% better a day sounds lame until day 365, when it's 37x. Today doesn't need to be impressive. It just needs to not be skipped. 📈"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "长期主义",
+  "text": "天才把复杂的事做成，高手把简单的事做十年。今天那件'小事'别嫌它小，它在偷偷攒利息。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Parkinson's law",
+  "text": "Work expands to fill the time you give it — like a goldfish in a bigger tank. Give today's task half the time you think it needs. Watch it shrink. 🐠"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "说不的艺术",
+  "text": "每一个随口的'好呀'，都是从你最重要的事里偷时间。今天的'不'，是为了保护那个真正的'是' 🛡️"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "The ONE thing",
+  "text": "If you could finish only ONE thing today and still call it a win — what is it? Do that before you open anything with a red dot."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "15-5-1规划",
+  "text": "15年后想成为谁？5年后要站在哪？那今年、今天该干嘛？\n倒着推，路才不会越走越歪。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Action → motivation",
+  "text": "Waiting to feel motivated is like waiting to feel hungry before buying groceries — by then you're eating chips. Move first; the mood catches up."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "注意力主权",
+  "text": "睁眼第一件事刷手机 = 把一天的方向盘交给算法 📱\n先给自己10分钟，再给世界。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Deep work",
+  "text": "Shallow work keeps you employed. Deep work gets you promoted — or free. Book 90 deep minutes before the shallow flood arrives."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "身份思维",
+  "text": "不是'我要坚持跑步'，而是'我是一个跑步的人'。前者靠意志力硬撑，后者只是在做自己。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Done > perfect",
+  "text": "Perfect is a very expensive way to never ship. Aim for 'good enough to get feedback' — reality is a better editor than you are."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "SMART目标",
+  "text": "'今年要变好'不是目标，是许愿。目标得能量化、有期限——但也留点余地，别把自己逼成KPI机器人 🤖"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Consistency > intensity",
+  "text": "One heroic 6-hour session then 9 days off loses to 30 boring minutes daily. Intensity is a firework; consistency is a sunrise. 🌅"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "注意力货币",
+  "text": "注意力才是你真正的工资卡。每次分心都是一笔小额免密支付——不疼，但月底一看，余额全没了 💸"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Rest as strategy",
+  "text": "Rest isn't the reward for finished work; it's part of the work. Athletes schedule recovery. Do you — or do you just collapse?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "单任务",
+  "text": "多任务不是效率高，是同时把五件事都做砸。\n今天试试：一次只开一个窗口。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Milestones",
+  "text": "A vague goal is fog; a milestone is a lighthouse. What does 'on track' look like by Friday? Write that — not 'do better.'"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "能量预算",
+  "text": "时间管理管的是钟表，精力管理管的是你。累成一滩泥时多出来的两小时，一文不值。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "The boring middle",
+  "text": "Mastery lives in the boring middle — after the honeymoon, before the payoff. Today's job isn't to love it. It's to show up anyway."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "清空大脑",
+  "text": "大脑是用来想事的，不是用来记事的。早上花3分钟把所有待办倒在纸上，脑内存瞬间释放 🧠"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Environment design",
+  "text": "Willpower is a battery; your environment is the power grid. Put the phone in another room and you won't need to be a saint."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "忙碌陷阱",
+  "text": "忙不是勋章，是症状。今天别问'我做了多少'，问'我推动了什么'。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Avoidance signal",
+  "text": "Your to-do list has one item you keep scrolling past. That's the one. Everything else is decoration."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "不做清单",
+  "text": "待办清单人人都有，'不做清单'才是高手的底牌。今天写下3件坚决不碰的事 ✋"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Minimum action",
+  "text": "The goal is a marathon; today's job is putting on shoes. Shrink the first step until it's almost embarrassing — then take it. 👟"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "复利",
+  "text": "急着要结果的人，往往走得最慢。种树最好的时间是十年前，其次是今天早上5点——就现在 🌱"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Attention leaks",
+  "text": "Your focus isn't weak, it's leaking — 47 tabs, 3 chats, 1 podcast. Plug the holes before blaming the bucket."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "拖延=情绪管理",
+  "text": "拖延不是懒，是在躲某种情绪：怕做不好、怕无聊、怕被评价。\n先问自己：我在逃避的，到底是什么感觉？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Time budgeting",
+  "text": "Plan the day like a budget: fixed costs (meetings), investments (deep work), fun money. No 'investment' line? You're just paying bills with your life."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "切换成本",
+  "text": "每次切换任务，大脑要十几分钟才能重新进入状态。回一句'收到'，代价可能是半小时专注。消息可以攒着一起回。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Variable rewards",
+  "text": "Your phone is a slot machine that fits in your pocket. Every pull-to-refresh is a lever. The house always wins — so leave the casino for 2 hours. 🎰"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "真休息",
+  "text": "下午犯困就刷手机？那不是休息，是给大脑喂垃圾食品。\n真休息：站起来，走五分钟，看看远处 🌳"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Parkinson's law (meetings)",
+  "text": "A 60-minute meeting will find 60 minutes of things to say. Book 25. Miraculously, the same decisions still get made."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "机会成本",
+  "text": "同事说'帮个小忙'，先算一下：这个小忙会挤掉你哪件大事？可以帮，但要清楚自己在付什么。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Busy ≠ productive",
+  "text": "If your calendar is a Tetris board with no gaps, you're not productive — you're just losing slowly with good graphics."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "完成>完美",
+  "text": "PPT改到第8版还在调字体？完美主义只是拖延穿了西装 👔 先交，再改。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Procrastination = emotion",
+  "text": "You're not avoiding the task. You're avoiding a feeling — dread, boredom, fear of sucking. Name the feeling, then do 5 minutes anyway."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "专注练习",
+  "text": "边开会边回邮件边扒饭 = 三件事都只完成60%。午饭就好好吃饭，这也是一次专注练习 🍱"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Time blocking",
+  "text": "Treat your deep-work block like a meeting with your most important client. Would you cancel on them for a 'quick question'?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "25-5法则",
+  "text": "又有人拉你进一个'很有前景'的新项目？越诱人的次要目标，越要躲远点——它们最擅长偷走主线的时间。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Energy mapping",
+  "text": "Hit the 2pm wall? That's not a character flaw — it's data. Schedule admin there, not your hardest thinking."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "方法囤积症",
+  "text": "别再收藏第101个效率方法了。方法从来不缺，缺的是把其中一个用满30天。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "GTD 2-minute rule",
+  "text": "Under two minutes? Do it now. Longer? It deserves a calendar slot — not a permanent apartment in your head."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "决策疲劳",
+  "text": "开完三个会再做重要决定？那时大脑电量只剩15% 🔋\n重要的决定，留给满电的时候。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Attention economy",
+  "text": "Every app is a store and your attention is the cash. 'Free' just means you pay in minutes. Check your receipt: screen time."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "浅层工作",
+  "text": "一上午回了50封邮件，感觉很充实？问问自己：哪一封让你离目标近了一步？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Batching",
+  "text": "Answering every message the second it arrives makes you a very well-paid notification. Batch them: three check-ins a day."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "无聊耐受",
+  "text": "排队10秒都要掏手机？无聊耐受力是专注力的地基。今天试试：等电梯时，就只是等电梯。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Momentum",
+  "text": "Post-lunch slump? Don't wait for a spark. Do the smallest visible thing — momentum is a better coffee. ☕"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "截止期效应",
+  "text": "给自己设个假截止时间：这件事下午3点前必须交。人在截止前的效率，堪比开了外挂 🎮"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Boundaries",
+  "text": "'No' feels rude; 'Not this week, but here's what I can do' feels professional. Same boundary, better packaging. 🎁"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "紧急陷阱",
+  "text": "今天的'紧急'里，有多少其实是别人的拖延转嫁到你头上？别人的火，不一定要你来灭 🔥"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Shipping",
+  "text": "The 80% version shipped today beats the 100% version living in your drafts forever. Drafts don't get feedback, promotions, or customers."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "身份投票",
+  "text": "想吃那块蛋糕时，问一句：'一个健康的人会怎么选？'不是禁止，是选择成为谁 🍰"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Time tracking",
+  "text": "You think you spent the morning on the report. Your screen time thinks otherwise. Trust the data, not the vibes."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "开放回路",
+  "text": "开会时突然想起要交水电费？别硬记，马上写下来。脑子里挂着的每件小事，都在偷偷耗电。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Deep work moat",
+  "text": "You can't do deep work in a shallow environment. Close Slack, phone face-down, one tab. Deep work needs a moat. 🏰"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "休息即策略",
+  "text": "午休不是摸鱼，是给下午充电。打工人最贵的资产，是那颗还没被榨干的脑子 😴"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Anticipation bias",
+  "text": "The task you're dreading is usually 20% hard and 80% dread. Start it, and the dread evaporates like fog at noon."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "知行合一",
+  "text": "知道和做到之间，隔着一个太平洋。今天下午只解决一件事：把'知道'变成'做过一次'。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Leverage tasks",
+  "text": "Ask of any task: does this move the needle, or just make me feel like I'm moving? Needle-movers first, busywork after 4pm."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "环境设计",
+  "text": "手机放桌上，就算不看，专注力也会下降——大脑在偷偷'待命'。放进抽屉，眼不见心才静。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Never miss twice",
+  "text": "Missed your habit yesterday? Fine. Missing twice is the start of a new habit. Rule of the day: never miss twice."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "优先级沟通",
+  "text": "老板临时加需求，别急着说好：'这个和我手上的A、B，优先级怎么排？'把选择题还给他，你就不用背锅 😏"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Present bias",
+  "text": "Your brain values 'scroll now' over 'better life later' because future-you feels like a stranger. Make it vivid: what does 5pm-you want finished?"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "会议效率",
+  "text": "'讨论讨论'两小时，结论是'下次再议'？忙碌的假象最迷人。下次开会前先问：这次要做出什么决定？"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Time tracking",
+  "text": "A man logged every hour of his life for 56 years and published 70+ books. You don't need 56 years — just tonight: where did today's hours actually go?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "时间黑洞",
+  "text": "今天最大的时间黑洞是什么？不用自责，记下来就好。看见，是改变的第一步 🕳️"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Done list",
+  "text": "Write a done list, not just a to-do list. Your brain hoards the unfinished and forgets the wins — correct the bias before bed. ✅"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "三八理论",
+  "text": "下班后的8小时开始了。今晚只给自己一个分配：1小时成长，剩下随便——但这1小时，别让手机吃掉 📚"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Invisible progress",
+  "text": "Today felt like nothing happened. That's what compounding looks like from the inside — boring, until suddenly it isn't."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "产出思维",
+  "text": "今天加班到很晚，是真的产出多，还是只是坐得久？工时≠成果，别为'坐牢时长'感动自己 🪑"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Sleep as investment",
+  "text": "Your brain files today's learning while you sleep. Staying up to 'get more done' is borrowing from tomorrow at a loan-shark interest rate."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "计划迭代",
+  "text": "今天计划全崩了？没关系，计划本来就是拿来改的。明天不是重来，是带着今天的数据再试一次。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Shutdown ritual",
+  "text": "End work with a shutdown ritual: write tomorrow's top 3, close the laptop, say 'done.' Unclosed loops will follow you to dinner."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "提前决策",
+  "text": "睡前选好明天最重要的那件事。早上5点的你不用再纠结，睁眼直接开干 ⏰"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Identity check",
+  "text": "Did today's you act like the person you're becoming? Not perfectly — just more often than not? That's the whole game."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "长远视角",
+  "text": "今天的忙碌，放到5年后看，还有几件重要？答案让你心慌，就是该调方向的信号。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Revenge bedtime procrastination",
+  "text": "Revenge bedtime scrolling = stealing back 'me time' by robbing tomorrow's energy. Give yourself a real hour of joy earlier, and you won't need to rob the night."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "打断审计",
+  "text": "今天被打断了多少次？哪些是别人，哪些是自己忍不住？最大的干扰源，常常是自己的手 ✋"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Progress tracking",
+  "text": "Progress you can't see is still progress. Track one number daily — pages, reps, dollars saved. Data beats doubt."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "习惯>激情",
+  "text": "坚持不下去时想想：你不需要热爱它，只需要别讨厌到放弃。成熟的坚持，不靠激情，靠习惯。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Parkinson review",
+  "text": "Which task took 3 hours that should've taken 1? Was it hard, or did it just have room to sprawl? Tomorrow, give it a fence."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "边界复盘",
+  "text": "今天答应了几件其实不想做的事？下次说'好'之前先停3秒——给自己一个说'不'的机会。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Discipline",
+  "text": "You didn't feel like it, but you did it anyway. That's not discipline failing — that IS discipline. Feelings are optional; showing up isn't."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "能量来源",
+  "text": "今天什么事让你充电，什么人让你掉电？精力不只被工作消耗，也被关系和情绪消耗。明天少见一个'电量杀手' ⚡"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Readiness illusion",
+  "text": "What didn't you ship today because it wasn't 'ready'? Ready is a feeling, not a fact. Ship one thing tomorrow before you feel ready."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "四行日记",
+  "text": "睡前四行日记：发生了什么？我感觉如何？学到了什么？明天做什么？\n5分钟，比焦虑一小时有用。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Self-comparison",
+  "text": "Compare yourself to who you were 30 days ago, not to someone's highlight reel. One is data; the other is fan fiction."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "睡眠环境",
+  "text": "睡前刷手机 = 给大脑打一针兴奋剂，再命令它马上睡着。手机放客厅，换本书陪你入睡 📖"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "No zero days",
+  "text": "Bad day? Make it a 'not zero' day. One push-up, one paragraph, one email. The streak matters more than the score."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "心流线索",
+  "text": "今天有没有一刻忘了看时间？那一刻你在做什么？那可能就是你该多花时间的地方 ✨"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Priority audit",
+  "text": "Look at today's calendar: how much went to your top 5 goals vs. the 20 'nice-to-haves'? Tomorrow, starve one nice-to-have."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "高价值时间",
+  "text": "今天最有价值的一小时花在了哪？答不上来的话，明天的第一个小时，先给它定个主题。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Attention audit",
+  "text": "Count today's 'just checking' moments. Each felt like 30 seconds. Add them up — that's the price of the book you didn't read."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "目标拆解",
+  "text": "大目标让人焦虑，是因为它太远、看不清。今晚把它拆成明天能做的一小步——焦虑就变成了待办 ✅"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Guilt-free rest",
+  "text": "Rest without guilt is a skill. You're not lazy — you're a phone at 3% insisting it can still stream 4K. Plug in. 🔌"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "身份vs打卡",
+  "text": "今天是坚持的第几天？别只数天数，看看自己有没有变成'那种人'。习惯的终点是身份，不是打卡记录。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Execution > planning",
+  "text": "Tonight's audit: did you hunt for a new strategy today, or execute the one you already have? Most of us don't need a better map — just more walking."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "收尾能力",
+  "text": "今天同时开了几个摊子？三个半成品，不如一个成品。明天少开一个摊，多收一个尾 🏁"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Pre-commit prime time",
+  "text": "Before bed, protect tomorrow's best hour: block it, name it, guard it. If you don't claim your prime time, someone's meeting will."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "可持续努力",
+  "text": "偶尔摆烂一晚没关系，关键是明天还能回来。可持续的努力，比一次性燃尽更值钱。"
+ }
+]

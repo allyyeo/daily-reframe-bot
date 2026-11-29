@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "BATNA",
+  "text": "Your leverage isn't how well you argue. It's how calmly you can stand up and leave.\nToday: what's your Plan B — and is it real or imaginary?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Interests vs positions",
+  "text": "Two people fight over one orange: one wants the juice, one wants the peel. 🍊 Before you split anything today, ask what each side actually wants it for."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Rules before the cake",
+  "text": "The cake rules get written before the cake is baked. Once there's frosting, everyone suddenly remembers they did the most work. 🎂 Agree on splits up front."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Persuade with their interest",
+  "text": "Nobody has ever been argued into wanting something. Lead with what's in it for them — your logic is just the receipt."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Face-saving",
+  "text": "Facts don't change minds that identity is guarding. If agreeing with you means admitting they were dumb, they won't. Build them a dignified exit."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Communication funnel",
+  "text": "What you say ≠ what they hear ≠ what they remember ≠ what they do. Every hop leaks.\nToday: one message, simple words, said twice."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Conclusion first",
+  "text": "Don't make people sit through the director's cut. 🎬 Conclusion first, reasons second, backstory only if asked."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Listen to understand",
+  "text": "Most people aren't listening, they're loading their reply. Today, rehearse less and ask 'and then?' more."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Empathy ≠ agreement",
+  "text": "'I get why you feel that way' doesn't mean 'you're right.' Empathy is a door, not a signature."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Make yes easy",
+  "text": "Make yes the lazy option: fewer steps, clear next action, pre-filled form. People rarely refuse ideas — they refuse effort."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Boundary cost",
+  "text": "A small 'no' today is cheap. A resentful 'yes' compounds like credit-card interest. 💳 Which yes on your calendar is secretly a no?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Reciprocity",
+  "text": "Give first, but give smart: useful, specific, unasked. Reciprocity runs on pleasant surprise, not on invoices."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Framing",
+  "text": "Same glass, two headlines: '90% survive' vs '10% die.' Pick your frame before you open your mouth — or they'll pick one for you."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Strategic silence",
+  "text": "Silence isn't empty air; it's the other side's turn to fill the gap. 🤫 Say your number, then let the quiet do the negotiating."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Leverage",
+  "text": "Leverage is a simple question with a rude answer: who needs this more? Know it before the meeting, not halfway through it."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Specific praise",
+  "text": "'Great job' is a participation sticker. 'Cutting that deck to 5 slides saved the meeting' is a promotion in disguise."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Asking questions",
+  "text": "The person asking questions is steering. The person giving speeches is a passenger who thinks they're driving. 🚗"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Peak-end rule",
+  "text": "People remember the peak and the ending. You can fumble the middle of a negotiation — don't fumble the goodbye."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Perspective switch",
+  "text": "Before any hard talk, write their top 3 worries next to yours. If you can't fill their column, you're not ready to talk yet."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "先谈钱",
+  "text": "跟朋友合伙，先把钱谈清楚，才有资格继续谈感情。🤝\n丑话说在前，是最温柔的体贴。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "谈感情为了不谈钱",
+  "text": "有人一直跟你谈情怀、谈未来、谈'我们是一家人'？温柔地问一句：那钱怎么算？大饼再香也不能当饭吃 🫓"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "利益对等",
+  "text": "长期合作靠的不是感情好，是利益对等。一方一直吃亏的关系，迟早有人开始摆烂。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "锚定效应",
+  "text": "第一个数字，决定整场谈判的地板和天花板 ⚓ 谁先开口不重要，谁的数字有依据才重要。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "观察≠评判",
+  "text": "'你总是迟到'是判决书，'这周你迟到了三次'是事实。今天说话，先给事实再给感受，判决书留着别发。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "Yes, and",
+  "text": "'是的，但是……'等于把前半句删了。试试'是的，而且……'——同一个意见，对方从防守变成合作。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "赢 vs 拿到",
+  "text": "吵架是为了赢，谈判是为了拿到东西。今天进门前问自己：我是来赢的，还是来拿结果的？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "体面拒绝",
+  "text": "拒绝不是翻脸，是给关系上保险。温柔而坚定地说不，比勉强答应后阴阳怪气体面一百倍。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "沟通目标",
+  "text": "开口之前先想清楚一句话：我要对方听完之后做什么？这句说不出来，就别急着约会议。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "先情绪后道理",
+  "text": "道理是讲给大脑听的。对方的情绪没被接住，你的道理只会被当成攻击。先接住，再说服。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "有效道歉",
+  "text": "有效道歉 = 说清错在哪 + 承担影响 + 下次怎么改。'对不起让你这么想'不是道歉，是二次伤害。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "把问题递回去",
+  "text": "谈僵了，别再加码解释，问一句：'怎样你才觉得可以？'把难题递回去，答案往往就在对方嘴里。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "涨薪逻辑",
+  "text": "涨薪不是求老板发善心，是让老板算明白：留住你比换掉你便宜。今天先把你的功劳账本整理好 📒"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "具体赞美",
+  "text": "夸人别只会说'厉害'，要说'你那封邮件一句话理顺了三个部门的分歧'。具体的夸奖，对方能记一年。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "立场 vs 利益",
+  "text": "他说'不行'，是立场；他为什么不行，才是利益。别跟立场硬刚，去挖那个'为什么'。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "倾听",
+  "text": "两只耳朵一张嘴，不是让你在对方说话时偷偷写反驳稿。今天练习：对方说完，数三秒再开口。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "对事不对人",
+  "text": "今天试试把主语从'你'换成'这件事'：'这件事卡在哪？'比'你怎么又……'好用十倍。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "简单重复",
+  "text": "你以为说了一遍对方就懂了？重要的事换三种说法讲三遍。信息在沟通漏斗里，漏得比你想的快。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Re-anchoring",
+  "text": "When they anchor low, don't haggle off their number — that's playing on their map. Re-anchor with your own number and a reason, then move on."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Strategic silence",
+  "text": "After they make an offer, count to seven in your head. ⏳ Many people will sweeten their own offer just to end the awkward pause."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Labeling emotions",
+  "text": "'It sounds like you're worried this will land on you.' Naming an emotion drains it. Hard to stay mad at someone who just read your mind."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Text tone trap",
+  "text": "Text strips out tone, so readers fill it with their worst mood. 'Ok.' reads like a breakup. Add one warm word before you hit send."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Draft folder",
+  "text": "Angry email? Write it, park it in drafts, reread after lunch. 📧 The send button has never once been improved by adrenaline."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Calibrated questions",
+  "text": "Swap 'Why did you do that?' (sounds like a cross-exam) for 'What made that the best option?' Same info, zero defensiveness."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Graceful no",
+  "text": "A graceful no has three parts: thanks, a clear no, and a door. 'Thanks for thinking of me — I can't take this on, but ping me in Q2.'"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Trade, don't give",
+  "text": "Never concede without a trade. Every 'okay, fine' should come with an 'if you…'. Free concessions just teach them to ask again."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Deadline leverage",
+  "text": "Their 'we need this by Friday' is your best clue. Your 'I need this by Friday' is their gift. Guard your deadlines like your PIN."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Multiple offers",
+  "text": "Give three offers, not one. One offer invites a yes/no fight; three invite 'which one?' — and reveal what they actually value."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Feedback without fights",
+  "text": "Aim feedback at the work, not the person: 'What would make this section punchier?' beats 'This is weak.' Same note, no war."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Mirroring",
+  "text": "Repeat their last three words with a curious tone: 'Too expensive?' Then go quiet. People talk their way to the real objection."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Dig for the interest",
+  "text": "They say 'I need it by Monday.' Ask what happens on Monday. The deadline is the position; the meeting with their boss is the interest."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Reading leverage",
+  "text": "Watch who follows up first, who over-explains, who fills the silence. That's who needs the deal more. 👀 Note it; don't announce it."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Salary anchor",
+  "text": "Don't hand over your current salary as the anchor — it's a ceiling dressed up as a fact. Anchor on the role's market value instead."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Labeled concessions",
+  "text": "A small concession, clearly labelled, earns a bigger one back. 'I normally can't, but I'll move the date for you' — the label does half the work."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Loss framing",
+  "text": "People fight harder to avoid losing $100 than to gain $100. Pitch what they'll stop losing, not just what they'll gain."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Confirm the deal",
+  "text": "End every tough call with 'So: X by Tuesday, you own Y.' Unwritten agreements evaporate by Thursday."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "已读不回",
+  "text": "已读不回，别急着脑补一部宫斗剧。他可能在开会、开车、或者在厕所 🚽 没有信息的时候，先别生产情绪。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "拆解锚点",
+  "text": "对方报价离谱？先别还价，问一句：'这个数是怎么算出来的？'让他自己去解释离谱。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "视角切换",
+  "text": "谈判卡住时，拿张纸写下对方最担心的三件事。写不出来，说明你一直在跟自己吵架。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "结论先行",
+  "text": "老板问进度，别从三周前讲起。第一句：'能按时交，有个风险需要你拍板。'剩下的他想听再说。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "给出解题方向",
+  "text": "砍价时说'我预算只有X'，比说'太贵了'好用。前者给对方一个解题方向，后者只给一个情绪。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看激励",
+  "text": "开会时谁最积极推动这件事？先看他能拿到什么。看懂了激励，就知道该跟谁谈、怎么谈。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "家庭沟通",
+  "text": "跟爸妈意见不合，先问'你最担心的是什么？'他们反对的往往不是你的决定，而是背后那份不安。接住担心，争吵少一半。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "私聊解决",
+  "text": "群聊里吵架是公开处刑，私聊才是解决问题。要面子去群里，要结果去私聊。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "我信息",
+  "text": "'你从来不管我'是宣战，'我最近一个人带娃有点撑不住'是求援。同一件事，主语一换，对方的反应就换了。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "小而具体的请求",
+  "text": "想让同事帮忙，别问'你有空吗？'（白送一个拒绝台阶），说'能帮我看10分钟这页吗？'小而具体，才好答应。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "选择题边界",
+  "text": "被临时塞活，别硬说不，问一句：'那这周原本的A和B，哪个往后放？'把选择题还回去，边界自然就出来了。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "拆穿'大家'",
+  "text": "听到'大家都觉得……'，问一句：'具体是谁？'模糊的'大家'，通常只有一两个人。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "先找钥匙",
+  "text": "人只信愿意信的。说服之前先搞清楚他最在乎什么——面子、安全感、还是KPI？找对钥匙，门一推就开 🔑"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "借钱边界",
+  "text": "朋友开口借钱，答应前先问自己：这笔钱回不来，我能当礼物吗？不能，就趁现在说不，别等以后连朋友一起赔。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "别发'在吗'",
+  "text": "找人别只发'在吗？'——自带压迫感，对方还得猜你要干嘛。直接说事+截止时间，彼此都省心。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "反复强调",
+  "text": "对方反复强调'我真不是为了钱'——恭喜，你找到了这场谈判的真正议题 💰"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "承诺成本",
+  "text": "口头答应最便宜。想知道对方是真心还是客气，请他做件有成本的小事：定时间、交定金、发封邮件。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "共同目标",
+  "text": "争论陷入'谁对谁错'就无解了。换成'我们都想要什么？'——从拔河变成一起抬桌子。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "给台阶",
+  "text": "当众纠正老板 = 赢了一个点，输了一整年。有分歧会后私聊，给对方留台阶，就是给自己留路。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Assumption check",
+  "text": "Replay today's toughest conversation. 🎧 Were you arguing with what they said — or with what you assumed they meant?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Resentful yes",
+  "text": "Count today's yeses you didn't mean. Each one is a small loan against future you, with resentment as the interest rate."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Delayed persuasion",
+  "text": "Didn't win the argument on the spot? Fine. Minds rarely change in the meeting — they change days later, in the shower. 🚿 Plant, don't push."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Apology without 'but'",
+  "text": "Owe someone an apology? Send it tonight, minus the 'but.' An apology with a 'but' is just an excuse wearing a tie. 👔"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Talk with, not at",
+  "text": "Who did you talk at today instead of with? Tomorrow, ask them one real question — and actually wait for the answer."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Own your clarity",
+  "text": "You weren't misunderstood; you were unclear. Annoying, but freeing — clarity is a skill you control. Their mood isn't."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Steelman test",
+  "text": "Honest check: could you have restated their point better than they did? If not, you weren't listening — you were waiting."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Boring explanations",
+  "text": "That 'seen' with no reply: write down the story you told yourself. Now write two boring alternatives. Boring is usually true."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Specific thanks",
+  "text": "Before bed, send one specific thank-you. 'You caught the typo in the contract' beats 'thanks for everything.' 20 seconds, lasts months."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Plan B audit",
+  "text": "If the deal you're stressing about died tomorrow, what would you do? If the answer is 'panic,' your homework is a Plan B, not better lines."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Explain the other side",
+  "text": "You don't have to agree with someone to understand them. Tonight, explain your opponent's view so well they'd nod along."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Pyrrhic wins",
+  "text": "Did you win the point but lose the person? 🏆 Some trophies cost more than they're worth. Which one would you return?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Delivery vs data",
+  "text": "Got harsh feedback? Split it into two piles: delivery (theirs to fix) and data (yours to use). Don't bin the gift because the wrapping was ugly."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Ending well",
+  "text": "How did today's conversations end? A clean outro — thanks, summary, next step — rescues a messy middle. Upgrade your goodbyes tomorrow."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Stop over-explaining",
+  "text": "Where did you over-explain today? Long justifications sound like guilt. 'That doesn't work for me' is a complete sentence."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Avoided conversations",
+  "text": "Which conversation are you dodging? Avoided talks don't vanish; they collect interest and come back as fights. 📅 Put it on the calendar."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Vague promises",
+  "text": "Said 'we should grab coffee sometime' today? Vague promises cost nothing and mean about as much. Turn one into a date, or let it go."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Lead with their goal",
+  "text": "Same facts, new opener, new outcome. Which talk today would've gone better if you'd opened with their goal instead of your problem?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "吵事还是吵对错",
+  "text": "复盘今天的争执：你们吵的是事，还是'谁对'？吵'谁对'的架没有赢家，只有两个伤员。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "上头信号",
+  "text": "今天哪句话一出口就后悔？别只自责，记下当时身体的'上头'信号。下次信号一来，先闭嘴三秒。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "拒绝≠否定你",
+  "text": "今天被拒绝了？被拒的是方案，不是你这个人。拆开看：方案可以改，人不用破防。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "假装没事",
+  "text": "今天说'没事'的时候，是真没事，还是怕麻烦？憋着的'没事'，迟早会以'你从来都……'的形式爆发 💥"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "接住赞美",
+  "text": "今天被夸了，是不是脱口而出'哪里哪里'？接住赞美说声'谢谢'，也是一种沟通能力。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "站到对方位置",
+  "text": "今天谁让你特别不爽？站到他的位置、背上他的KPI再看一遍——理解不等于原谅，但能让你少内耗。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "延迟答复",
+  "text": "今天又'不好意思拒绝'了？下次试试'我考虑一下，明天回你'。给自己留一晚，冲动答应的事会少一半。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "观点要有出处",
+  "text": "今天开会说了几次'我觉得'？少一点'我觉得'，多一点'数据显示/客户说'，才不会变成'你觉得我觉得'的口水战。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "说清为什么",
+  "text": "今天有句话被误解了？先别怪对方理解力，查查自己是不是只说了'要什么'，没说'为什么'。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "关系账户",
+  "text": "今天你在谁那儿存了钱（帮忙、倾听、夸奖），又从谁那儿取了钱？只取不存，再好的关系也会透支 🏦"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "让步要换东西",
+  "text": "今天让步了吗？回想一下：那一步换回了什么？什么都没换回来的让步，不叫让步，叫送。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "先开口的人",
+  "text": "吵架后别执着于'谁先道歉'。先开口的不是输家，是更在乎这段关系、也更有掌控力的那个人。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "反馈 vs PUA",
+  "text": "今天有没有'被PUA'的感觉？分清楚：反馈指向事，PUA指向你这个人。前者收下，后者退货。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "注意力是礼物",
+  "text": "今天聊天时有没有偷看手机？注意力是最贵的礼物，敷衍是最便宜的伤害。明天把手机扣过来 📱"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "坏消息趁早",
+  "text": "今天是不是又报喜不报忧了？坏消息越早说越便宜，拖到最后，'风险'就升级成'事故'。明天先把它说出口。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "解决问题 vs 情绪",
+  "text": "今天你是在解决问题，还是在解决情绪？对方想被听见时你在给建议，对方要方案时你在共情——错位比冷漠更伤人。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "语气镜子",
+  "text": "今晚问自己：今天哪句话，如果别人对我这么说，我会不舒服？语气是一面双向镜子 🪞"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "体面收尾",
+  "text": "今天有不欢而散的对话吗？别等对方，发一句'今天我语气有点冲，明天我们再对一下'。体面收尾，关系才有下一集。"
+ }
+]

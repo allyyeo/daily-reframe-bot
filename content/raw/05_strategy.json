@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "局与势",
+  "text": "做事前先看两样：局——你手里有什么牌、坐在哪个位置；势——风往哪边吹。牌烂顺风能飞，牌好逆风也得喝西北风 🌬️\n今天你的局和势各是什么？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Strategy = saying no",
+  "text": "Strategy isn't the list of things you'll do. It's the much longer list you'll politely ghost. 👻 What are you saying no to today?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Buffett 25-5",
+  "text": "Write 25 goals. Circle 5. The other 20 aren't 'later' — they're the most dangerous list you own, because they're just good enough to steal your day."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "集中优势",
+  "text": "十个指头按跳蚤，一个也按不住 🦗。今天只挑一个突破口，把兵力全压上去。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Positioning",
+  "text": "Can a stranger describe you in one sentence? If it takes a paragraph, the market will write that sentence for you — and you won't like it."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "差异化",
+  "text": "跟卷王比谁更卷，等于在别人主场踢客场。不比'更多'，比'不同'——你有什么是别人懒得做、或做不了的？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Circle of competence",
+  "text": "Play where you know the rules better than the table. Anywhere else, you're not a player — you're the liquidity. 🃏"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "选择战场",
+  "text": "战场选对，仗就赢了一半。别在别人的鱼塘里钓自己的鱼——先问：这场比赛的规则，对我有利吗？🎣"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Timing",
+  "text": "Right move, wrong time = wrong move. Planting seeds in December doesn't make you hardworking, just cold. ❄️ What season is your project actually in?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "多算胜",
+  "text": "孙子说'多算胜，少算不胜'。翻译成打工人话：开会前多想五分钟，开会后少背五小时锅。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Optionality",
+  "text": "Prefer moves that open doors over moves that lock them. Today, pick the option that leaves tomorrow-you with more choices, not fewer. 🚪"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "抓主要矛盾",
+  "text": "问题有一百个，真正卡脖子的通常只有一个。今天别'全面推进'，先找那根一拔就全松的线头 🧶。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Moats",
+  "text": "Anything you can learn in a weekend, so can everyone. Your moat is the boring thing you've done for 1,000 days that nobody wants to copy."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "持久战",
+  "text": "想三个月翻身的，一般三个月就放弃了。长期目标分阶段：防御→相持→反攻。\n今天你在哪个阶段？别用反攻的心态打防御的仗。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Asymmetric warfare",
+  "text": "Small players don't win by being a mini version of the giant. They go where the giant is too big to turn. 🐘 What niche is too small for them to care about?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "不战而屈人之兵",
+  "text": "最高级的赢，是让对手觉得根本没必要打。今天哪场架，能用一次提前沟通、一条清晰边界直接免掉？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Edge",
+  "text": "If you can't name your edge in a game, you don't have one — you have hope. Hope is lovely. It's just not a strategy."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "定位",
+  "text": "想当'什么都会一点'的人？市场会自动翻译成'什么都不太行'。挑一个标签，先把它焊死在自己身上 🔧。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Retreat as strategy",
+  "text": "Retreat isn't losing; it's repositioning with your army still alive. Generals who never retreat do end up in history books — as cautionary tales."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "顺势而为",
+  "text": "顺势而为不是躺平，是把桨划在水流的方向上 🚣。今天花五分钟看看：你所在行业的水，正往哪边流？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Resource strategy",
+  "text": "Can't outspend them? Outlast them. Can't outlast them? Out-think them. Can't do any of that? Congratulations — you just learned to pick a different fight."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "充分准备",
+  "text": "不打无准备之仗。准备不是做漂亮PPT，是把'万一'提前问一遍：万一他说不？万一延期？你的B计划在哪？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Which game",
+  "text": "Before you sprint, check which race you entered. Plenty of people win the 100m beautifully — in the middle of a marathon. 🏃"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "试点突破",
+  "text": "新想法别一上来就梭哈。先找个小村子试点：成本最小、反馈最快。村里跑通了，再进城 🏘️。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Strategy vs tactics",
+  "text": "Tactics without strategy is a very efficient way to get lost. Before the to-do list, write one line: what am I actually trying to win?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "主动权",
+  "text": "被动的人忙着回消息，主动的人忙着定议程。今天的第一件事，是你选的，还是别人塞给你的？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Differentiation",
+  "text": "'Better' starts a price war. 'Different' starts a category. Stop polishing to be 5% better; find the angle that makes comparison awkward."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "调查研究",
+  "text": "没有调查就没有发言权。坐在工位上想出来的'用户需求'，多半是你自己的需求 🙃。今天去跟一线聊十分钟。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Cycles",
+  "text": "Cycles don't repeat — they come back wearing a new outfit and a fake mustache. 🥸 Ask: what did today's 'brand new thing' look like 10 years ago?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "分水岭",
+  "text": "分水岭往往发生在没人看见的时候。今天那件没人鼓掌的小事，可能才是真正的主线任务。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Choose the ground",
+  "text": "Most battles are decided before they start — by who picked the ground, the timing and the allies. Do your fighting on the calendar, not in the meeting."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "统筹兼顾",
+  "text": "弹钢琴十个指头都要动，但有主旋律也有伴奏 🎹。今天的主旋律是哪件？其他的，统统降调处理。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Compounding position",
+  "text": "Some moves win today. Some moves make every future move easier. Favor the second kind — it's compound interest on strategy."
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "退出机制",
+  "text": "会下牌桌比会打牌更重要。给手上每个项目设一条止损线：走到哪一步，就体面撤？"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Big fish, small pond",
+  "text": "Being a big fish in a small pond isn't settling. It's how you grow gills strong enough for the ocean. 🐟"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "能力圈",
+  "text": "能力圈不在大，在于知道边界在哪。圈外的'好机会'，大多是给圈内人准备的提款机 🏧。"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Identity positioning",
+  "text": "Decide what you want to be known for, then make today's calendar look like the trailer for that movie. 🎬"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "主不可以怒而兴师",
+  "text": "被同事气到想当场回怼？先默念：主不可以怒而兴师。问一句——这么怼，对我有利吗？合于利而动，不合于利而止 🧘。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Attack where weak",
+  "text": "Don't storm the fortress. Find the unguarded side gate. In a negotiation: skip the point they're defending hardest and go where they didn't prepare."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "兵形象水",
+  "text": "水不跟石头硬碰，它绕过去，再慢慢把石头磨圆 💧。方案被否？换条路径，而不是提高音量。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Winning the argument",
+  "text": "You can win the argument and lose the deal. Before proving you're right, check what 'right' is going to cost you."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看局",
+  "text": "开会前先看局：谁拍板、谁有否决权、谁只是来凑人数的。跟凑数的人吵得面红耳赤，等于对空气打拳 🥊。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Underdog tactics",
+  "text": "Underdog? Don't play the favorite's game. Speed, intimacy, weirdness — use the weapons big players are too slow or too careful to carry."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "避实击虚",
+  "text": "竞争对手样样都强？那就找他最不屑做的那块 🧩。巨头看不上的小生意，正是小玩家的大生意。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Leverage",
+  "text": "Before asking for something, ask: what do they need that only I can give? No answer = you're making a request, not a negotiation."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "实事求是",
+  "text": "老板说'这个很简单'，你说'好的'——这不叫配合，叫给未来的自己挖坑 🕳️。实事求是：先把真实工作量摆上桌。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Timing the ask",
+  "text": "Ask for the raise after the win, not after the fire. Same words, different weather, totally different answer. ☀️"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "战术撤退",
+  "text": "这仗今天打不赢？'我再想想，下周给您完整方案'——这不是认怂，是把战场挪到对你有利的时间。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pick your hills",
+  "text": "Not every hill is worth dying on. Most hills aren't even worth jogging up. Pick one this week; let the rest go with a smile."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "具体分析",
+  "text": "别人的成功经验，是在别人的局里才成立。具体问题具体分析：他的打法，放在你的资源和时机下还灵吗？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Change the arena",
+  "text": "If they're great at talking, move it to writing. If they're great at writing, move it to a meeting. Change the arena, change the odds."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "集中火力",
+  "text": "汇报时别讲十个亮点，讲一个能让老板记住的就够了。散弹打鸟，一只都打不中 🎯。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Listen longer",
+  "text": "In any negotiation, whoever names a number first often anchors — and whoever listens longer usually learns more. Ask one more question before you answer."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "识别画大饼",
+  "text": "对方在画大饼？问三个问题：什么时候、具体多少、写不写进合同。饼是画的，合同是印的 🥞。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Option value",
+  "text": "If you don't have to decide yet, don't. An open option is worth something; a rushed decision quietly spends it."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "不上头",
+  "text": "对方故意激怒你，往往是因为你冷静时他打不过你。不上头，是最便宜的防御 🛡️。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Pilot, don't pitch",
+  "text": "Don't pitch the revolution; pitch the two-week experiment. People say no to big plans. They say 'sure, try it' to small pilots."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "借势",
+  "text": "一个人推车能累死，找到正在下坡的那段路，车自己会走。今天的提案，能挂在公司正在推的哪个大方向上？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Momentum",
+  "text": "Momentum is perishable. When something is working, double down today — not after next quarter's planning cycle. 🔥"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "利益结盟",
+  "text": "办公室政治不是站队，是让你的事变成别人的事。你的方案里，有没有能让别人'顺便受益'的部分？"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Strategic no",
+  "text": "A strategic 'no' sounds like: 'If I take this on, which of my current priorities should I drop?' It shows the cost without making you the villain."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "示弱",
+  "text": "示弱不等于弱。有时一句'这块我不太懂，你能教教我吗'，比秀肌肉更能撬开信息 🔓。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "BATNA",
+  "text": "Your strongest negotiating position is a good alternative. Spend less time rehearsing the pitch and more time building a plan B you'd genuinely be fine with."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "群众路线",
+  "text": "想知道产品哪里烂？别问会议室里的人，去问客服和销售。一线的吐槽，是最便宜的情报 📞。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Avoid price wars",
+  "text": "Competing on price is a race to the bottom — and you might win. 🏁 Find the thing customers pay extra for, not the thing they haggle over."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "规则前置",
+  "text": "最好的冲突处理，是在冲突发生前把规则说清楚。分蛋糕的规矩，要在蛋糕烤好之前定 🎂。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Visible step back",
+  "text": "Sometimes the strongest move is a visible step back. It makes the other side reveal how badly they wanted you at the table."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "抓主要矛盾",
+  "text": "项目都延期了，大家还在吵字体颜色 🎨。主要矛盾是排期，不是配色。把话题拉回最关键的那一个。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Small wins",
+  "text": "Big players need big wins to move their needle. You don't. Collect ten small wins they'd never bother with — that's your growth curve."
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "时机",
+  "text": "同一句建议，老板焦虑时说是救命稻草，老板得意时说是泼冷水。说什么重要，什么时候说更重要 ⏰。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Read the board",
+  "text": "Before a move, ask: who gains if this works, who loses, and who's just pretending to care? The board tells you more than the speeches. ♟️"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "能而示之不能",
+  "text": "能而示之不能。谈判桌上别一上来就把底牌全摊开——保留一点神秘感，本身就是筹码 🃏。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "One front at a time",
+  "text": "Never open a second front while the first is still burning. Napoleon tried it. Ask Russia how that went. ❄️"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "低成本证伪",
+  "text": "不确定的事，先用最小成本试：发个问卷、做个样品、问三个真客户。别花一年去验证一个一周就能证伪的想法。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "自我纠错",
+  "text": "今天错在哪一步？认错不丢人，死不认错才丢人又丢钱 💸。纠错越早，学费越便宜。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Right front",
+  "text": "Tonight, don't ask 'did I work hard?' Ask 'did I work on the right front?' Effort on the wrong battlefield is just expensive cardio."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "局势复盘",
+  "text": "复盘别只问'谁的错'。问：当时的局是什么？势往哪边走？哪一步我顺了势，哪一步在逆流划船？"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Anger audit",
+  "text": "Any decision today made while angry? Revisit it now, calm. Still agree? Great. If not, you just found tomorrow's first task."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "主要矛盾回顾",
+  "text": "今天忙了十件事，主要矛盾解决了吗？没有的话，那九件可能只是围着主要矛盾跳广场舞 💃。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Yes audit",
+  "text": "Count your yeses today. Each one was a silent no to something else. Which of those hidden no's do you regret most?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "相持阶段",
+  "text": "今天毫无进展？持久战里，相持阶段本来就最难熬。别拿第一天的热情，去衡量第一百天的价值。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Positioning check",
+  "text": "If someone summed up what you did today in one sentence, would it match who you're trying to become?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "以退为进",
+  "text": "今天退了一步，别觉得憋屈。退一步是为了看清全局，不是认输。明天站在哪，比今天谁赢更重要。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Cycles in costume",
+  "text": "Something today felt totally new? Search your memory for its older cousin. Cycles love a costume change — last time's lessons still apply."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "试点复盘",
+  "text": "今天的小实验结果如何？跑通了就放大，跑不通就转向。试点的全部意义就是：便宜地失败 🧪。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Unused edge",
+  "text": "Where did you have an unfair advantage today — and did you actually use it? Most people leave their edge in the drawer."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "一线的声音",
+  "text": "今天听到最真实的一句话，来自谁？往往不是会议室里嗓门最大的，而是离一线最近的。记下来。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "No audience",
+  "text": "Nobody clapped for what you did today? Good. Turning points rarely have an audience. Keep building where nobody's watching. 🌱"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "多算靠复盘",
+  "text": "今天有没有一个'早知道就好了'？把它写进下次的检查清单。'多算胜'不是天赋，是一次次复盘攒出来的 📋。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Moat vs paint",
+  "text": "Did today add a brick to your moat or just repaint the castle? Both feel productive. Only one keeps the invaders out. 🏰"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "不必打的仗",
+  "text": "今天有没有一场本可以避免的冲突？下次试试提前沟通、预设边界。最好的仗，是不用打的那场。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Idea or timing?",
+  "text": "Was today's flop a bad idea — or a good idea at a bad time? Don't bin it. File it in a drawer labeled 'later.'"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "可替代性",
+  "text": "今天做的事里，哪件'换个人也能做'？哪件'只有你会这么做'？后者攒多了，才叫护城河。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Dents vs holes",
+  "text": "Split today's energy across seven things? You made seven dents and zero holes. Tomorrow: one hole."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "情绪雷区",
+  "text": "今天被谁气到了？问问自己：他踩中了我哪根神经？知道自己的雷区，就不会被人当遥控器按 🎮。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Freeing troops",
+  "text": "Quitting a losing battle tonight isn't failure. It's freeing up troops for one you can actually win."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "圈外硬撑",
+  "text": "今天有没有在能力圈外硬撑？撑住了叫运气，没撑住叫学费。圈外的事，先请教，再出手。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Doors review",
+  "text": "Did today's choices leave future-you more doors or fewer? Only close a door when you're sure the room behind it is empty."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "逆势",
+  "text": "今天特别费劲？可能不是你不够努力，是你在逆势。明天找找顺风的路线，别跟风向较劲 🪁。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Asymmetry review",
+  "text": "Look at today's bets. Tiny downside, big upside? Do more. Big downside, tiny upside? Why is that still on your plate?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "敢于放弃",
+  "text": "复盘你今天说过的'好的'，哪几个本该说'不'？战略的本质，是敢放弃那些看起来也还不错的东西。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Speedboat",
+  "text": "Being small isn't a weakness; it's a speedboat next to a tanker. 🚤 Did you turn quickly today when you could have?"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "事实还是脑补",
+  "text": "今天的判断，几成是查过的事实，几成是脑补？没有调查就没有发言权——包括对自己的发言权。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Quiet wins",
+  "text": "Your best wins today were probably quiet ones — the problem you prevented, the fight you defused. Give yourself credit for those."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "胜负前定",
+  "text": "今天的结果，大概率一周前就写好了。想让下周赢，今晚就把前因排好：明天第一件事做什么？"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Front-line learning",
+  "text": "What did the people closest to the real work tell you today? If the answer is 'nothing,' you weren't asking — or weren't listening."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "不比忙",
+  "text": "今天又在跟人比'谁更忙'？比忙是最低效的内卷。明天换个比法：比谁更聚焦、更不同。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Phase thinking",
+  "text": "Long games have phases: survive, stabilize, scale. Don't judge a survival-phase day by scaling-phase standards."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "平淡日子",
+  "text": "今天平淡无奇？很多转折点就藏在这种日子里。记下今天做的一个小选择，三个月后回头看 📓。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Self-correction",
+  "text": "Strategy isn't being right the first time. It's noticing you're wrong faster than everyone else — and adjusting before it gets expensive."
+ }
+]

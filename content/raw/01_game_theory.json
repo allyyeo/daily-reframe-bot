@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Repeated games",
+  "text": "Before every move today, ask: one-shot or repeated? The stranger at the airport gets one-shot rules. Coworkers, clients, your sister — that's a 40-year game. Price your behavior accordingly."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Mechanism design",
+  "text": "Whoever writes the rules wins before anyone plays. 📜 Pick one game you keep losing and ask: can I change the rules instead of just trying harder?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Positive-sum thinking",
+  "text": "Not every table is a pie fight. Before you grab a fork, ask: can we bake a bigger pie? 🥧 Most of life is positive-sum — zero-sum thinking just shrinks the pie."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Reputation as an asset",
+  "text": "Reputation is the only asset that compounds while you sleep and crashes in one screenshot. Make one small deposit today that nobody asked for."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Credible commitment",
+  "text": "Willpower is a promise. Commitment is a promise with a lock. 🔒 Want to write daily? Tell 5 people and attach a penalty. Remove the exit and future-you stops negotiating."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Focal points",
+  "text": "Without a plan, people drift to the obvious spot — the clock tower, the default option, the first number said. Be the one who creates the obvious spot. Set a default today."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "First vs second mover",
+  "text": "First mover gets the land. Second mover gets the map with the landmines marked. Today's question: is this a flag-planting race, or a game where watching first pays?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Nash equilibrium",
+  "text": "Everyone in a bad meeting culture is being 'rational' — nobody gains by changing alone. That's a Nash equilibrium. Escaping it takes a coalition, not a hero. Who's your first ally?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Play the player",
+  "text": "Amateurs play their cards. Pros play the person. ♠️ Before your next meeting, spend less time polishing your argument and more on what the other side needs to say yes."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Mixed strategy",
+  "text": "If people can predict you perfectly, you're not a player — you're a script. A little unpredictability isn't chaos. It's leverage you keep in your pocket. 🎲"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Costly signaling",
+  "text": "Talk is free, so that's roughly what it's worth. People only believe signals that cost something — time, money, risk. What costly signal will you send today?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Tragedy of the commons",
+  "text": "The office fridge is gross for the same reason oceans get overfished: everyone's a bit responsible, so no one is. Which shared thing in your life needs a name on it?"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Coordination problems",
+  "text": "Plenty of 'conflicts' are really coordination failures: everyone wants the same thing, nobody wants to move first. Sometimes the whole fix is one bold message: 'Doing X at 3pm. Who's in?'"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Screening",
+  "text": "Want serious people? Make entry slightly costly. A small fee, a test task, a longer form — the unserious filter themselves out. Screening beats guessing."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Choose your game",
+  "text": "You can't out-hustle someone in their home game. The smartest move is often picking which game to play. Find the one where your weird strengths are the rules."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Infinite games",
+  "text": "Finite players want to win. Infinite players want to keep playing. Career, health, love — all infinite. Don't trade the whole season for one trophy. 🏆"
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Information asymmetry",
+  "text": "In every deal, someone knows more. If you can't tell who, it's probably not you. 🕵️ Spend 20 minutes getting the info edge before you open your mouth."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Burning bridges",
+  "text": "Cortés burned his ships so retreat wasn't an option. You don't need arson — just delete the app, cancel plan B, pay the non-refundable fee. 🔥 Make quitting more expensive than finishing."
+ },
+ {
+  "slot": "morning",
+  "lang": "en",
+  "model": "Moral hazard",
+  "text": "When someone else pays for the crash, people drive faster. Safety nets change behavior — including yours. Which cushion is quietly making you sloppy?"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "分蛋糕规则",
+  "text": "蛋糕烤好了再谈怎么分？那不叫分，叫抢 🎂\n规则要在开工前定：分工、署名、分钱。今天哪个合作，还没把丑话说在前面？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "顶维构规矩",
+  "text": "低维争对错，顶维定规矩。吵赢一次只赢一次，改了规则次次都赢。今天别急着吵，想想哪条规则能让这问题不再发生。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "正和博弈",
+  "text": "职场不是吃鸡，最后不一定只能活一个。别一上来就当零和局打——先问能不能把饼做大，再谈怎么分。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "重复博弈",
+  "text": "一锤子买卖靠套路，无限游戏靠人品。圈子就这么小，今天被你坑的人，三年后可能坐在你面试官的位置上。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "声誉资产",
+  "text": "信誉是唯一越用越值钱的货币：攒一万次，花一次就清零。今天，别透支。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "可信承诺",
+  "text": "「我尽量」≈「我不会」。真正可信的承诺都带代价：押金、截止日、当众说出口。今天给自己的目标加把锁 🔒"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "昂贵信号",
+  "text": "嘴上说爱你最便宜，凌晨三点开车来接你才贵。可信的信号都很贵——今天你愿意为哪件事付出真成本？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "纳什均衡",
+  "text": "全组都在假装加班，因为谁先走谁吃亏。每个人都很理性，整体很傻——这就是纳什均衡。打破它，需要一个先走的人，加一条新规矩。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "选局思维",
+  "text": "选局比打牌重要。在别人的主场卷，卷到吐也只是陪跑。今天问问自己：这局的规则，对我有利吗？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "位置意识",
+  "text": "同一手牌，坐庄和坐末家是两种打法。先看清自己的位置和筹码，再决定激进还是保守。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "公地悲剧",
+  "text": "群里没人认领的事，最后都没人做。「大家负责」= 没人负责。今天手上的事，有没有落到具体某个人名下？"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "后发优势",
+  "text": "先吃螃蟹的是英雄，也常常是被夹的那个 🦀\n不是每局都要抢第一，有时第二个进场的人才拿走利润。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "机制设计",
+  "text": "谁设计游戏，谁就是庄家。打工人翻身不是更会打，而是开始自己定小规则：截止日、流程、验收标准。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "混合策略",
+  "text": "太好猜的人最好拿捏。永远秒回、永远让步、永远加班——对方早把你算进成本了。今天给自己留一点不确定性。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "胆小鬼博弈",
+  "text": "两车对冲，谁先打方向谁输？狠人会把方向盘拔下来扔出窗外 🚗 让对方确信你不会让。前提是：对面得是个正常人。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "逆向选择",
+  "text": "高薪急招、零门槛、躺着赚——条件越好越要多想一步：好东西为什么偏偏剩给我？逆向选择总把最差的货留给最着急的人。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "持久战",
+  "text": "速胜论和亡国论都是上头。值得做的事大多是持久战：先求不败，再积小胜。今天赢一个小局就够了。"
+ },
+ {
+  "slot": "morning",
+  "lang": "zh",
+  "model": "以牙还牙",
+  "text": "重复博弈的最强策略：以善开局，以牙还牙，及时原谅，简单透明。今天第一招，先给善意。"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Cheap talk",
+  "text": "'We're like a family here.' 'Great exposure!' 'Let's circle back.' Cheap talk costs nothing to say, so it's worth nothing to hear. Ask for something that costs them."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Credible vs empty threats",
+  "text": "A threat you won't carry out is just a public announcement of your bluff. Never threaten what you're not willing to do — and when you do mention it, say it calmly."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Ultimatum game",
+  "text": "In experiments, people reject free money when the split feels insulting. Humans will pay to punish unfairness. 🤝 When you negotiate, leave the other side enough dignity to say yes."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Winner's curse",
+  "text": "Won the bidding war? Congrats — you were the most optimistic person in the room. 🏆 Before celebrating, ask why everyone else stopped."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Adverse selection",
+  "text": "The seller who's desperate to unload is the one to worry about. When a 'great deal' comes looking for you, ask: why me, and why now?"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "First-mover anchoring",
+  "text": "In salary talks, the first number becomes the center of gravity. Know the market? Anchor first and high. Don't? Let them go first and listen hard."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Costly signals at work",
+  "text": "'I'm a fast learner' is cheap talk. A shipped side project is a costly signal. Stop describing yourself — show receipts. 🧾"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Skin in the game",
+  "text": "Handing off work with zero consequences attached? Expect the quality to match. Tie a piece of the outcome to the person doing it — even just their name on it."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Time pressure & info edges",
+  "text": "'Offer ends today!' usually means someone is protecting an information edge. Urgency is how the person who knows more wins. Sleep on it. 😴"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "BATNA",
+  "text": "Your power at the table isn't your argument — it's your alternative. Write down your walk-away option before the meeting. No plan B = negotiating with your hands tied."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Chicken game",
+  "text": "Two people refusing to back down in an email thread? You're playing chicken over a font choice. Ask: is this cliff worth driving off?"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Tit-for-tat",
+  "text": "Someone took credit for your work? Respond clearly once. If they course-correct, go back to cooperating. Not a war, not a doormat — a mirror. 🪞"
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Schelling points",
+  "text": "Round numbers and 50/50 splits are magnets — they just feel fair. Want to close fast? Offer the focal point. Want room to move? Avoid it with a precise number like 8,350."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Payoff tables",
+  "text": "Before predicting someone's move, ask what they win from each option. People are rarely irrational — you just haven't seen their payoff table yet."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Prisoner's dilemma",
+  "text": "Two teammates hoarding info so neither looks replaceable? Classic prisoner's dilemma — both end up worse off. Share first, share visibly, and watch trust start to compound."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Auction discipline",
+  "text": "Bidding on anything today — a flat, a vintage bag, a project? Decide your max before the adrenaline starts. Auction fever is just ego holding a paddle."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Tying your hands",
+  "text": "'My boss won't approve above X' is a commitment device. Giving up the power to concede makes your offer credible. Sometimes weakness on paper is strength at the table."
+ },
+ {
+  "slot": "midday",
+  "lang": "en",
+  "model": "Second-mover advantage",
+  "text": "In meetings, the first idea gets attacked; the second one gets refined. Not sure of your angle? Let someone float the trial balloon, then upgrade it. 🎈"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "便宜话",
+  "text": "「下次请你吃饭」「有机会合作」「回头细聊」——不花成本的话，一律打三折听。有没有约具体时间，才是真信号。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "空头威胁",
+  "text": "「再这样我就辞职！」说了十次都没走，老板早免疫了。不可信的威胁，等于亲手把底牌递给对方。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "赢家诅咒",
+  "text": "抢到了热门房、热门股、热门对象？先别嗨 🏠 你可能只是全场最乐观的那个人——出价最高，常常意味着估得最离谱。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "道德风险",
+  "text": "公司报销打车，人人叫专车；自己掏钱，地铁真香。花别人的钱办别人的事最不心疼。合作前先问：搞砸了，对方要承担什么？"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "信息不对称",
+  "text": "卖课的永远比你清楚这课值多少钱。智商税 = 信息差的过路费 💸 付款前先想：在这笔交易里，我是不是那个「信息差」？"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "最后通牒博弈",
+  "text": "分钱分太狠，对方宁可掀桌子也不让你赚。人会花钱惩罚不公平。谈判留三分余地，不是心软，是保住成交。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "看人打牌",
+  "text": "别只看牌，要看打牌的人。同一个方案：给控制欲强的老板出选择题，给忙疯的老板只给结论。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "合于利而动",
+  "text": "会议上吵赢了，项目却黄了。开口前先问：我要赢这场嘴，还是赢这件事？"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "宽容版以牙还牙",
+  "text": "被同事坑了一次？回击一次，表明你不是软柿子；对方改了，就翻篇。记仇一辈子的人，在重复博弈里最先出局。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "承诺装置",
+  "text": "砍价时说「这是公司定的，我也做不了主」，你立刻变强了。把自己的手绑起来，对方才信你是真的不能让。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "冷战博弈",
+  "text": "情侣冷战，都在等对方先低头——这是胆小鬼博弈，撞上就是两败俱伤。先递台阶的不是输家，是更会算账的那个。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "切蛋糕机制",
+  "text": "两个人分蛋糕最公平的办法：一个切，另一个先挑。好规则不靠人品，靠让自私的人也只能做对的事。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "识别信号",
+  "text": "朋友圈晒加班、晒自律，是信号还是噪音？真信号又贵又难装。判断一个人，只看那些装不出来的东西。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "信息暴露",
+  "text": "对方问「你预算多少？」，别急着亮底牌，反问「你们这类方案一般什么价位？」——谁先暴露信息，谁先被动。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "消耗战",
+  "text": "跟人较劲之前先算：他耗得起多久，我耗得起多久？耗不过，就别开打；耗得过，就别着急。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "搭便车",
+  "text": "小组作业人人想躺，最后全组一起挂。解法不是骂人，是让贡献可见：分工写清楚，每部分署名。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "价格战困境",
+  "text": "两家奶茶店互相降价，最后谁都没赚钱，只有顾客笑了 🧋 囚徒困境里，比打败对手更聪明的是：别进价格战。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "终局效应",
+  "text": "判断合作方靠不靠谱，看他在「最后一单」时怎么做——散伙、离职、合同快到期。没有下一局时的表现，才是真实策略。"
+ },
+ {
+  "slot": "midday",
+  "lang": "zh",
+  "model": "收益矩阵",
+  "text": "觉得对方的行为离谱？画一下他的收益表。大部分「奇葩」只是你没看见他的KPI挂在哪。"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Generous tit-for-tat",
+  "text": "Tit-for-tat wins, but generous tit-for-tat wins more: forgive the occasional slip. The world is noisy. Not every late reply is a declaration of war. 📵"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Wrong game",
+  "text": "Tonight's 复盘: did I lose because I played badly, or because I was playing the wrong game? Fix the second one first — it's the bigger leak."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Grudges",
+  "text": "A grudge is a war of attrition against yourself — and the other person isn't even playing. Drop it tonight and take your fuel back."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Reputation as forecast",
+  "text": "If today were the only data anyone had on you, what would they predict about tomorrow-you? That forecast is your reputation."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Zero-sum trap",
+  "text": "Did anything today become a win-lose fight that could've been win-win? Your partner is not your rival in the Who-Did-More-Chores Olympics. 🏅"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Empty threats to self",
+  "text": "'No gym tomorrow = no Netflix.' You've said it 12 times. Your brain knows you're bluffing. Make one tiny rule you'll actually enforce."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Equilibrium in relationships",
+  "text": "Both scrolling at dinner because the other one is? That's an equilibrium, not a personality flaw. Someone has to move first. Could be you, tonight. 📱"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Sunk-cost attrition",
+  "text": "Count the fights you're still in only because you've already invested. Wars of attrition end when someone stops counting the past and starts counting the future."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Reward cooperation",
+  "text": "Who cooperated with you today when they didn't have to? Thank them. Rewarding cooperation is how you keep a good equilibrium alive. 🙏"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Receipts over speeches",
+  "text": "Review your relationships by receipts, not speeches. Who showed up when it was inconvenient? Those are costly signals. Everything else is cheap talk. 💌"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Owning the downside",
+  "text": "Did you take a risk today because someone else would clean up the mess? Moral hazard isn't just for banks. Own the downside and your choices get sharper."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Redesign your rules",
+  "text": "Phone in bed means you lose every time — the rules are rigged. Don't try harder tonight; change the game. Charger goes in the kitchen. 🔌"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Self-credibility",
+  "text": "You're in a repeated game with future-you. Every broken promise lowers your own credit score. Keep one small promise tonight and start repairing it."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Predictable with allies",
+  "text": "Unpredictability is a weapon against rivals. With allies, boring is beautiful. Were you reliable today to the people on your side?"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Unfair vs unequal",
+  "text": "Felt cheated today? Check: unfair, or just unequal? Feeling insulted makes us reject decent deals. Separate the sting from the math."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Attention commons",
+  "text": "Your attention is a pasture and every app is a herdsman grazing it. Who overgrazed yours today? Fence off one field tomorrow. 🐑"
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Signal vs substance",
+  "text": "Did you spend today signaling work or doing it? Fast replies, cc'ing the boss, looking busy — signaling burns energy too. Shift some of it to the real thing."
+ },
+ {
+  "slot": "evening",
+  "lang": "en",
+  "model": "Info gaps",
+  "text": "Got outplayed today and can't say why? Usually someone knew something you didn't. Write down the one fact you wish you'd had — and go get it before next round."
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "宽恕策略",
+  "text": "今天谁让你不爽了？重复博弈里，偶尔原谅一次才是最优解。世界有噪音，别把一次失误当成宣战。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "复盘选局",
+  "text": "复盘别只问「哪步走错了」，再问「是不是进错了局」。走错一步能改，进错局越努力越亏。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "争对错",
+  "text": "今天吵赢了几次？真正解决了几个问题？赢了嘴、输了人，这账不划算。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "信号与噪音",
+  "text": "已读不回先别脑补。一次可能在开会，三次就是答案。看模式，不看单次 📵"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "内耗零和",
+  "text": "跟自己吵架是最纯的零和博弈：不管哪个你赢了，输的都是你。今晚先停战。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "规则胜过意志",
+  "text": "同一个坑今天又踩了？别骂自己，定条规矩：比如「500块以上的东西，睡一晚再买」。规则比意志力靠谱。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "回报合作",
+  "text": "今天谁帮了你？记得回一份。合作是重复博弈，你的回应决定对方下次还帮不帮。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "轻诺寡信",
+  "text": "今天随口答应了几件事？「有空一起」「回头发你」——信用就是被这些空头支票一点点掏空的。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "家庭机制",
+  "text": "家里的碗总没人洗？公地悲剧。别靠自觉，靠轮值表。很多家庭矛盾是机制问题，不是人品问题 🍽️"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "被拿捏复盘",
+  "text": "今天在哪件事上被拿捏了？复盘一下：是对方信息比我多，还是我太着急？下次补信息，还是补耐心？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "因果代替背锅",
+  "text": "出了问题第一反应找谁背锅？找到人只是止损，找到漏洞才是解决。今晚只问：哪个环节让这件事注定会发生？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "跨期囚徒困境",
+  "text": "今天的你和明天的你在玩囚徒困境：今晚熬夜爽，明早的你买单。对明天的自己好一点，他会报答你的 🌙"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "慢一拍",
+  "text": "今天有没有话说太多？情绪一上头，底牌全亮了。高手说话都慢一拍。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "别被贱卖",
+  "text": "被利用不可怕，可怕的是被贱卖。复盘一下：今天你付出的时间和精力，换回了等价的东西吗？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "退出策略",
+  "text": "有些局的最优解是不玩。今天哪件事让你持续消耗却毫无回报？明天考虑体面离场 🚪"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "看结构不看情绪",
+  "text": "今天被人气到了？别问「他为什么这样对我」，问「他在玩什么游戏，收益是什么」。看懂结构，火气降一半。"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "面子税",
+  "text": "今天有没有为了面子多付钱、多揽活？面子是全场最贵的竞拍者。复盘：哪一笔是在为自尊买单？"
+ },
+ {
+  "slot": "evening",
+  "lang": "zh",
+  "model": "堵住退路",
+  "text": "明早想早起？今晚就把闹钟放到房间另一头 ⏰ 别跟明天的自己谈判，提前把他的退路堵上。"
+ }
+]
