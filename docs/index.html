@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#111216" id="meta-theme" />
+  <title>Daily Reframe</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #111216;
+      --bg-glow: radial-gradient(120% 80% at 50% 0%, rgba(230, 194, 139, 0.14), transparent 60%);
+      --card: rgba(255, 255, 255, 0.045);
+      --card-border: rgba(230, 194, 139, 0.18);
+      --ink: #F5F1E8;
+      --ink-muted: rgba(245, 241, 232, 0.62);
+      --accent: #E6C28B;
+      --accent-soft: rgba(230, 194, 139, 0.14);
+      --pill-bg: rgba(255, 255, 255, 0.06);
+      --pill-active-bg: rgba(230, 194, 139, 0.18);
+      --pill-active-ink: #F7DEC0;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      --divider: rgba(230, 194, 139, 0.22);
+    }
+
+    /* Midday: Warm Editorial Paper (inspired by 看穿事 parchment cards) */
+    body[data-slot="midday"] {
+      --bg: #F6F0E4;
+      --bg-glow: radial-gradient(110% 70% at 50% 0%, rgba(196, 145, 92, 0.16), transparent 62%);
+      --card: rgba(255, 252, 246, 0.88);
+      --card-border: rgba(139, 98, 60, 0.18);
+      --ink: #1F1A15;
+      --ink-muted: rgba(31, 26, 21, 0.56);
+      --accent: #9E5634;
+      --accent-soft: rgba(158, 86, 52, 0.10);
+      --pill-bg: rgba(31, 26, 21, 0.055);
+      --pill-active-bg: #1F1A15;
+      --pill-active-ink: #F6F0E4;
+      --shadow: 0 20px 50px rgba(82, 56, 32, 0.10);
+      --divider: rgba(158, 86, 52, 0.22);
+    }
+
+    /* Evening: Dusk Twilight */
+    body[data-slot="evening"] {
+      --bg: #181421;
+      --bg-glow: radial-gradient(120% 80% at 50% 0%, rgba(228, 146, 118, 0.18), transparent 60%);
+      --card: rgba(255, 245, 240, 0.045);
+      --card-border: rgba(228, 154, 122, 0.20);
+      --ink: #F4EEF7;
+      --ink-muted: rgba(244, 238, 247, 0.60);
+      --accent: #E8A184;
+      --accent-soft: rgba(232, 161, 132, 0.14);
+      --pill-bg: rgba(255, 255, 255, 0.06);
+      --pill-active-bg: rgba(232, 161, 132, 0.20);
+      --pill-active-ink: #FAD4C4;
+      --shadow: 0 24px 60px rgba(8, 5, 16, 0.55);
+      --divider: rgba(232, 161, 132, 0.24);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100dvh;
+      background-color: var(--bg);
+      background-image: var(--bg-glow);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      transition: background-color 0.45s ease, color 0.35s ease;
+    }
+
+    .app {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      padding: max(18px, env(safe-area-inset-top)) 20px max(22px, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-title {
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .icon-btn {
+      background: var(--pill-bg);
+      color: var(--ink);
+      border: 1px solid var(--card-border);
+      border-radius: 999px;
+      height: 36px;
+      padding: 0 13px;
+      font-size: 13px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .icon-btn:active { transform: scale(0.96); }
+
+    /* Slot switcher */
+    .slots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: var(--pill-bg);
+      padding: 5px;
+      border-radius: 16px;
+      border: 1px solid var(--card-border);
+    }
+
+    .slot-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 10px 6px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      transition: all 0.25s ease;
+    }
+
+    .slot-btn .slot-time { font-size: 11px; opacity: 0.78; }
+
+    .slot-btn.active {
+      background: var(--pill-active-bg);
+      color: var(--pill-active-ink);
+      font-weight: 600;
+    }
+
+    /* Main editorial card */
+    .card-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 28px;
+      padding: 32px 26px 26px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      position: relative;
+      overflow: hidden;
+      animation: cardIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.985); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .model-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .theme-label {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, var(--divider), transparent 85%);
+    }
+
+    .note-text {
+      margin: 4px 0 8px;
+      font-family: 'Fraunces', 'Noto Serif SC', Georgia, serif;
+      font-size: 23px;
+      line-height: 1.55;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      white-space: pre-line;
+      word-break: break-word;
+    }
+
+    .note-text.lang-zh {
+      font-family: 'Noto Serif SC', 'PingFang SC', 'Hiragino Sans GB', serif;
+      font-size: 24px;
+      line-height: 1.72;
+      letter-spacing: 0.02em;
+      font-weight: 500;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .slot-intent {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .act-btn {
+      background: var(--pill-bg);
+      color: var(--ink);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      height: 36px;
+      padding: 0 12px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .act-btn:active { transform: scale(0.94); }
+    .act-btn.saved {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Bottom day navigation */
+    .day-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      background: var(--pill-bg);
+      color: var(--ink);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      height: 44px;
+      padding: 0 16px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .nav-btn:active { transform: scale(0.96); }
+
+    .day-center {
+      flex: 1;
+      text-align: center;
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 12px;
+    }
+
+    .day-num {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .day-hint {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Drawer modal (Saved & Day Picker) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 50;
+    }
+
+    .drawer-backdrop.open { display: flex; }
+
+    .drawer {
+      width: 100%;
+      max-width: 480px;
+      max-height: 76dvh;
+      background: var(--bg);
+      border-top: 1px solid var(--card-border);
+      border-radius: 24px 24px 0 0;
+      padding: 20px 20px max(24px, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-title { font-size: 16px; font-weight: 600; }
+
+    .drawer-list {
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-right: 2px;
+    }
+
+    .saved-item {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--ink);
+    }
+
+    .saved-item-meta {
+      font-size: 11.5px;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .saved-item-text {
+      font-family: 'Fraunces', 'Noto Serif SC', serif;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(12px);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .jump-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .jump-input {
+      flex: 1;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      background: var(--pill-bg);
+      color: var(--ink);
+      padding: 0 14px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body data-slot="morning">
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-title">Daily Reframe</span>
+        <span class="brand-sub" id="today-date">Loading…</span>
+      </div>
+      <button class="icon-btn" id="open-saved" aria-label="Saved notes">
+        <span>★</span><span id="saved-count">0</span>
+      </button>
+    </header>
+
+    <nav class="slots" aria-label="Time of day">
+      <button class="slot-btn" data-slot="morning">
+        <span>🌅 Morning</span>
+        <span class="slot-time">5:00 AM</span>
+      </button>
+      <button class="slot-btn" data-slot="midday">
+        <span>☀️ Midday</span>
+        <span class="slot-time">12:00 PM</span>
+      </button>
+      <button class="slot-btn" data-slot="evening">
+        <span>🌇 Evening</span>
+        <span class="slot-time">5:00 PM</span>
+      </button>
+    </nav>
+
+    <section class="card-stage" id="card-stage">
+      <article class="card" id="card">
+        <div class="card-meta">
+          <span class="model-pill" id="model-pill">…</span>
+          <span class="theme-label" id="theme-label"></span>
+        </div>
+        <div class="divider"></div>
+        <p class="note-text" id="note-text">Loading your reframe…</p>
+        <div class="card-footer">
+          <span class="slot-intent" id="slot-intent">Set the frame</span>
+          <div class="card-actions">
+            <button class="act-btn" id="copy-btn" title="Copy">Copy</button>
+            <button class="act-btn" id="save-btn" title="Save">☆ Save</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="day-nav">
+      <button class="nav-btn" id="prev-day">← Prev</button>
+      <div class="day-center" id="day-center" title="Tap to jump to a day">
+        <div class="day-num" id="day-num">Day 1 / 365</div>
+        <div class="day-hint">Tap to jump · Swipe card</div>
+      </div>
+      <button class="nav-btn" id="next-day">Next →</button>
+    </footer>
+  </main>
+
+  <div class="drawer-backdrop" id="drawer-backdrop">
+    <div class="drawer">
+      <div class="drawer-head">
+        <span class="drawer-title" id="drawer-title">Saved</span>
+        <button class="icon-btn" id="close-drawer">Close</button>
+      </div>
+      <div class="drawer-list" id="drawer-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const START_DATE = "2026-11-29";
+    const TZ = "America/Los_Angeles";
+    const SLOT_ORDER = ["morning", "midday", "evening"];
+    const SLOT_META = {
+      morning: { label: "🌅 5AM", intent: "Set the frame", themeColor: "#111216" },
+      midday:  { label: "☀️ 12PM", intent: "In the arena", themeColor: "#F6F0E4" },
+      evening: { label: "🌇 5PM", intent: "Recalibrate", themeColor: "#181421" },
+    };
+    const THEME_NAMES = {
+      "01_game_theory": "Game Theory",
+      "02_incentives_people": "Incentives",
+      "03_first_principles": "First Principles",
+      "04_systems": "Systems",
+      "05_strategy": "Strategy",
+      "06_decisions": "Decisions",
+      "07_focus_execution": "Execution",
+      "08_inner_game": "Inner Game",
+      "09_negotiation_comm": "Negotiation",
+      "10_learning_models": "Mental Models",
+    };
+
+    let schedule = [];
+    let currentDay = 1;
+    let currentSlot = "morning";
+    let saved = JSON.parse(localStorage.getItem("reframe_saved") || "[]");
+
+    function getPacificNow() {
+      const now = new Date();
+      const parts = Object.fromEntries(
+        new Intl.DateTimeFormat("en-CA", {
+          timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit",
+          hour: "2-digit", minute: "2-digit", hour12: false,
+        }).formatToParts(now).map(p => [p.type, p.value])
+      );
+      return {
+        dateStr: `${parts.year}-${parts.month}-${parts.day}`,
+        hour: parseInt(parts.hour, 10),
+        pretty: new Intl.DateTimeFormat("en-US", {
+          timeZone: TZ, weekday: "short", month: "short", day: "numeric",
+        }).format(now),
+      };
+    }
+
+    function computeTodayDay(dateStr, total) {
+      const a = Date.UTC(...START_DATE.split("-").map((n, i) => i === 1 ? n - 1 : +n));
+      const b = Date.UTC(...dateStr.split("-").map((n, i) => i === 1 ? n - 1 : +n));
+      const diff = Math.floor((b - a) / 86400000);
+      return (((diff % total) + total) % total) + 1;
+    }
+
+    function defaultSlotForHour(hour) {
+      if (hour < 11) return "morning";
+      if (hour < 16) return "midday";
+      return "evening";
+    }
+
+    function noteKey(day, slot) { return `${day}:${slot}`; }
+    function isSaved(day, slot) { return saved.includes(noteKey(day, slot)); }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove("show"), 1800);
+    }
+
+    function render(animate = true) {
+      if (!schedule.length) return;
+      const entry = schedule[currentDay - 1];
+      const note = entry[currentSlot];
+      const meta = SLOT_META[currentSlot];
+
+      document.body.dataset.slot = currentSlot;
+      document.getElementById("meta-theme").setAttribute("content", meta.themeColor);
+
+      document.querySelectorAll(".slot-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.slot === currentSlot);
+      });
+
+      const card = document.getElementById("card");
+      if (animate) {
+        card.style.animation = "none";
+        card.offsetHeight;
+        card.style.animation = "";
+      }
+
+      document.getElementById("model-pill").textContent = note.model || meta.label;
+      document.getElementById("theme-label").textContent = THEME_NAMES[note.theme] || "";
+
+      const textEl = document.getElementById("note-text");
+      textEl.textContent = note.text;
+      textEl.className = `note-text lang-${note.lang}`;
+
+      document.getElementById("slot-intent").textContent = `${meta.label} · ${meta.intent}`;
+      document.getElementById("day-num").textContent = `Day ${currentDay} / ${schedule.length}`;
+
+      const saveBtn = document.getElementById("save-btn");
+      const activeSave = isSaved(currentDay, currentSlot);
+      saveBtn.classList.toggle("saved", activeSave);
+      saveBtn.textContent = activeSave ? "★ Saved" : "☆ Save";
+      document.getElementById("saved-count").textContent = saved.length;
+
+      const url = new URL(location.href);
+      url.searchParams.set("day", currentDay);
+      url.searchParams.set("slot", currentSlot);
+      history.replaceState(null, "", url);
+    }
+
+    // Slot buttons
+    document.querySelectorAll(".slot-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentSlot = btn.dataset.slot;
+        render();
+      });
+    });
+
+    // Day buttons
+    document.getElementById("prev-day").addEventListener("click", () => {
+      currentDay = currentDay <= 1 ? schedule.length : currentDay - 1;
+      render();
+    });
+    document.getElementById("next-day").addEventListener("click", () => {
+      currentDay = currentDay >= schedule.length ? 1 : currentDay + 1;
+      render();
+    });
+
+    // Save & Copy
+    document.getElementById("save-btn").addEventListener("click", () => {
+      const k = noteKey(currentDay, currentSlot);
+      if (saved.includes(k)) {
+        saved = saved.filter(x => x !== k);
+        showToast("Removed from saved");
+      } else {
+        saved.unshift(k);
+        showToast("Saved ★");
+      }
+      localStorage.setItem("reframe_saved", JSON.stringify(saved));
+      render(false);
+    });
+
+    document.getElementById("copy-btn").addEventListener("click", async () => {
+      const note = schedule[currentDay - 1][currentSlot];
+      try {
+        await navigator.clipboard.writeText(`${note.model}\n\n${note.text}`);
+        showToast("Copied to clipboard");
+      } catch {
+        showToast("Copy not supported here");
+      }
+    });
+
+    // Drawer helpers
+    const backdrop = document.getElementById("drawer-backdrop");
+    const closeDrawer = () => backdrop.classList.remove("open");
+    document.getElementById("close-drawer").addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", e => { if (e.target === backdrop) closeDrawer(); });
+
+    // Open Saved drawer
+    document.getElementById("open-saved").addEventListener("click", () => {
+      document.getElementById("drawer-title").textContent = `Saved (${saved.length})`;
+      const body = document.getElementById("drawer-body");
+      body.innerHTML = "";
+      if (!saved.length) {
+        body.innerHTML = `<p style="color:var(--ink-muted);font-size:14px;margin:8px 0;">Tap ☆ Save on any card to keep your favorites here.</p>`;
+      } else {
+        saved.forEach(k => {
+          const [d, s] = k.split(":");
+          const dayNum = parseInt(d, 10);
+          const note = schedule[dayNum - 1]?.[s];
+          if (!note) return;
+          const item = document.createElement("button");
+          item.className = "saved-item";
+          item.innerHTML = `
+            <div class="saved-item-meta">Day ${dayNum} · ${SLOT_META[s].label} · ${note.model}</div>
+            <div class="saved-item-text"></div>`;
+          item.querySelector(".saved-item-text").textContent = note.text;
+          item.addEventListener("click", () => {
+            currentDay = dayNum;
+            currentSlot = s;
+            closeDrawer();
+            render();
+          });
+          body.appendChild(item);
+        });
+      }
+      backdrop.classList.add("open");
+    });
+
+    // Jump to Day drawer
+    document.getElementById("day-center").addEventListener("click", () => {
+      const p = getPacificNow();
+      const todayDay = computeTodayDay(p.dateStr, schedule.length);
+      document.getElementById("drawer-title").textContent = "Jump to day";
+      const body = document.getElementById("drawer-body");
+      body.innerHTML = `
+        <div class="jump-row">
+          <input class="jump-input" id="jump-input" type="number" min="1" max="${schedule.length}" value="${currentDay}" />
+          <button class="nav-btn" id="jump-go">Go</button>
+        </div>
+        <button class="nav-btn" id="jump-today" style="width:100%;">Back to Today (Day ${todayDay})</button>
+      `;
+      body.querySelector("#jump-go").addEventListener("click", () => {
+        const val = parseInt(body.querySelector("#jump-input").value, 10);
+        if (val >= 1 && val <= schedule.length) {
+          currentDay = val;
+          closeDrawer();
+          render();
+        }
+      });
+      body.querySelector("#jump-today").addEventListener("click", () => {
+        currentDay = todayDay;
+        currentSlot = defaultSlotForHour(p.hour);
+        closeDrawer();
+        render();
+      });
+      backdrop.classList.add("open");
+    });
+
+    // Touch swipe on card to move between morning / midday / evening
+    let touchX = null;
+    const stage = document.getElementById("card-stage");
+    stage.addEventListener("touchstart", e => { touchX = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener("touchend", e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) < 48) return;
+      const idx = SLOT_ORDER.indexOf(currentSlot);
+      if (dx < 0 && idx < 2) { currentSlot = SLOT_ORDER[idx + 1]; render(); }
+      else if (dx > 0 && idx > 0) { currentSlot = SLOT_ORDER[idx - 1]; render(); }
+    }, { passive: true });
+
+    // Init
+    (async () => {
+      const p = getPacificNow();
+      document.getElementById("today-date").textContent = p.pretty;
+      const res = await fetch("schedule.json");
+      schedule = await res.json();
+
+      const params = new URLSearchParams(location.search);
+      const qDay = parseInt(params.get("day"), 10);
+      const qSlot = params.get("slot");
+
+      currentDay = (qDay >= 1 && qDay <= schedule.length) ? qDay : computeTodayDay(p.dateStr, schedule.length);
+      currentSlot = SLOT_ORDER.includes(qSlot) ? qSlot : defaultSlotForHour(p.hour);
+      render(false);
+    })();
+  </script>
+</body>
+</html>

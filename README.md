@@ -1,48 +1,38 @@
-# Daily Reframe Bot 🧠
+# Daily Reframe 🧠
 
-365 days of short mindset reframes — **3 notifications a day** (5:00 AM, 12:00 PM, 5:00 PM Pacific) pushed to your Telegram.
+365 days of mindset reframes — **3 native phone notifications a day** (5:00 AM, 12:00 PM, 5:00 PM Pacific). Tap any notification to open a clean, auto-themed visual card.
 
-- **1,095 unique notes** (zero repeats all year) across 10 themes: Game Theory, Incentives & Reading People, First Principles, Systems Thinking, Strategy & Positioning, Decisions & Probability, Focus & Execution, Inner Game, Negotiation & Communication, and Learning & Mental Models.
-- **Bilingual mix:** 549 English + 546 Mandarin. Each note is in whichever language delivers the punchline best, and **every day mixes both languages**.
-- **3 slots with distinct jobs:**
-  - 🌅 **5:00 AM** — Set the frame (first principles, positioning, priorities)
-  - ☀️ **12:00 PM** — In the arena (incentives, game theory, reading people, decisions)
-  - 🌇 **5:00 PM** — Recalibrate (systems, feedback, 复盘, inner game)
-
----
-
-## 3-Minute Setup (Telegram + GitHub)
-
-### Step 1 — Create your Telegram bot
-1. Open Telegram and search for **`@BotFather`** (verified blue check).
-2. Send `/newbot`.
-3. Pick a display name (e.g. `Daily Reframe`) and a username ending in `bot` (e.g. `ally_reframe_bot`).
-4. Copy the **bot token** BotFather gives you (looks like `123456789:AAH...`).
-5. Tap the link to your new bot and press **Start** (or send `hi`).
-
-### Step 2 — Add the bot token to GitHub Secrets
-1. Go to this repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**.
-2. Name: `TELEGRAM_BOT_TOKEN`
-3. Secret: paste your bot token → **Add secret**.
-
-### Step 3 — Get your Chat ID & add it
-1. Go to the **Actions** tab → click **Find my Telegram chat ID** → **Run workflow**.
-2. Open the finished run → copy the `CHAT ID:` number (e.g. `987654321`).
-3. Go back to **Settings → Secrets and variables → Actions → New repository secret**:
-   - Name: `TELEGRAM_CHAT_ID`
-   - Secret: paste that number → **Add secret**.
-
-### Step 4 — Test it!
-Go to **Actions → Daily Reframe → Run workflow**, pick `morning` and `day: 1`, and hit **Run workflow**. Your phone should ping within ~30 seconds. 🎉
+- **Live visual app:** https://allyyeo.github.io/daily-reframe-bot/
+- **Auto time-of-day themes:**
+  - 🌅 **5:00 AM** — Calm Dawn Dark (easy on early-morning eyes)
+  - ☀️ **12:00 PM** — Warm Editorial Paper (parchment & ink)
+  - 🌇 **5:00 PM** — Dusk Twilight (calm evening review)
+- **1,095 unique notes** (549 English + 546 Mandarin, zero repeats, every day mixes both languages).
 
 ---
 
-## Android Tips
-- Open the bot chat in Telegram → tap the bot's name → **Notifications → Customize** to pick a distinct sound.
-- **Pin** the chat so it stays easy to revisit.
-- In Android Settings → Apps → Telegram → Battery → set to **Unrestricted** so pushes aren't delayed.
+## Setup: Cloudflare Workers + ntfy (On-the-second, 100% Free)
 
-## Customizing
-- **Timezone / start date:** edit `TZ_NAME` and `START_DATE` in `.github/workflows/daily-reframe.yml`.
-- **Add or edit notes:** edit any file in `content/raw/*.json`, then run `python3 scripts/build_schedule.py` to rebuild `content/schedule.json`.
-- **Note on GitHub cron timing:** GitHub Actions scheduled workflows can occasionally run 5–15 minutes after the scheduled minute during peak load. The script fires 3 minutes early and sleeps until the exact minute when GitHub is on time, and covers both PST and PDT automatically.
+### Step 1 — Install `ntfy` on Android (30 sec)
+1. Install **ntfy** from the Google Play Store (free, open source, no login needed).
+2. Open ntfy → tap **`+`** → type a **private, unique topic name** (e.g. `ally-reframe-7392`) → tap **Subscribe**.
+3. Set Android Settings → Apps → ntfy → Battery → **Unrestricted**.
+
+### Step 2 — Deploy the Cloudflare Worker (2 min)
+1. Go to [dash.cloudflare.com](https://dash.cloudflare.com) (free account).
+2. In the left sidebar: **Compute (Workers) → Workers & Pages → Create → Create Worker**.
+3. Name it `daily-reframe-notifier` → click **Deploy** → click **Edit code**.
+4. Replace the default code with [`cloudflare/worker.js`](cloudflare/worker.js) → click **Deploy**.
+5. Click **Settings → Variables and Secrets → Add**:
+   - **Type:** Secret · **Name:** `NTFY_TOPIC` · **Value:** your topic name (e.g. `ally-reframe-7392`)
+   - *(Optional)* Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` too if you also want Telegram messages with an **"Open Visual Card"** button.
+6. Click **Settings → Trigger Events → Cron Triggers → Add** and add these 3 crons (covers both PST & PDT automatically):
+   - `0 12,13 * * *` *(5:00 AM Pacific)*
+   - `0 19,20 * * *` *(12:00 PM Pacific)*
+   - `0 0,1 * * *` *(5:00 PM Pacific)*
+
+### Step 3 — Test it in 1 click!
+Open in your browser:
+`https://daily-reframe-notifier.<your-subdomain>.workers.dev/test?slot=morning&day=1`
+
+Your Android phone will ping immediately — **tap the notification** and it opens straight into the visual card! 🎉

@@ -44,19 +44,48 @@ def detect_slot(now):
     return None, None
 
 
+SITE_URL = "https://allyyeo.github.io/daily-reframe-bot/"
+
+
 def format_message(day, slot, note):
     cfg = SLOTS[slot]
     header = f"{cfg['label']} · {note['model']}" if note.get("model") else cfg["label"]
     return f"{header}\n\n{note['text']}\n\n— Day {day}/365"
 
 
-def send_telegram(token, chat_id, text):
-    data = urllib.parse.urlencode({
+def send_ntfy(topic, day, slot, note):
+    cfg = SLOTS[slot]
+    click_url = f"{SITE_URL}?day={day}&slot={slot}"
+    body = f"{note['model']}\n{note['text']}".encode("utf-8")
+    req = urllib.request.Request(
+        f"https://ntfy.sh/{urllib.parse.quote(topic)}",
+        data=body,
+        headers={
+            "Title": f"Daily Reframe - {cfg['label'].split()[-1]} (Day {day}/365)",
+            "Click": click_url,
+            "Tags": "sparkles",
+            "Actions": f"view, Open Visual Card, {click_url}",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        if resp.status >= 400:
+            raise RuntimeError(f"ntfy error: {resp.status}")
+
+
+def send_telegram(token, chat_id, text, click_url):
+    payload = json.dumps({
         "chat_id": chat_id,
         "text": text,
-        "disable_web_page_preview": "true",
-    }).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
+        "disable_web_page_preview": True,
+        "reply_markup": {
+            "inline_keyboard": [[{"text": "✨ Open Visual Card", "url": click_url}]]
+        },
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        data=payload,
+        headers={"Content-Type": "application/json"},
+    )
     with urllib.request.urlopen(req, timeout=30) as resp:
         body = json.loads(resp.read())
     if not body.get("ok"):
@@ -88,16 +117,28 @@ def main():
     schedule = json.load(open(SCHEDULE, encoding="utf-8"))
     day = args.day or ((now.date() - start).days % len(schedule)) + 1
     note = schedule[day - 1][slot]
+    click_url = f"{SITE_URL}?day={day}&slot={slot}"
     msg = format_message(day, slot, note)
     print(msg)
+    print("Card:", click_url)
 
     if args.dry_run:
         return
+
+    sent = False
+    ntfy_topic = os.environ.get("NTFY_TOPIC")
+    if ntfy_topic:
+        send_ntfy(ntfy_topic, day, slot, note)
+        sent = True
+
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat_id:
-        sys.exit("Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID")
-    send_telegram(token, chat_id, msg)
+    if token and chat_id:
+        send_telegram(token, chat_id, msg, click_url)
+        sent = True
+
+    if not sent:
+        sys.exit("Missing NTFY_TOPIC or TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID")
     print("Sent ✅")
 
 

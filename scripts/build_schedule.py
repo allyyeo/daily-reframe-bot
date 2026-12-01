@@ -111,6 +111,9 @@ def main():
         schedule.append({"day": day + 1, "morning": m, "midday": md, "evening": ev})
 
     json.dump(schedule, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    docs_out = os.path.join(ROOT, "docs", "schedule.json")
+    os.makedirs(os.path.dirname(docs_out), exist_ok=True)
+    json.dump(schedule, open(docs_out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     langs = defaultdict(int)
     same_lang_days = 0
     for d in schedule:

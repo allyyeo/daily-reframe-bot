@@ -1,0 +1,13 @@
+name = "daily-reframe-notifier"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Fires on the exact minute at 5:00 AM, 12:00 PM, and 5:00 PM Pacific.
+# Each pair covers PDT (UTC-7) and PST (UTC-8); worker.js checks local
+# Pacific hour so only the active one sends.
+[triggers]
+crons = [
+  "0 12,13 * * *",
+  "0 19,20 * * *",
+  "0 0,1 * * *"
+]
