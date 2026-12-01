@@ -1,32 +1,32 @@
 /**
  * Daily Reframe — Cloudflare Worker (on-the-second Cron Trigger)
  *
- * Fires at exact 5:00 AM, 12:00 PM, 5:00 PM Pacific (auto-handles PST/PDT).
+ * Fires at exact 5:00 AM, 12:00 PM, 5:00 PM in TZ (default: Asia/Singapore, UTC+8).
  * Supports:
  *   - ntfy (recommended for Android): native phone notification; tapping opens
- *     the visual card directly in one tap! Set secret/var: NTFY_TOPIC
+ *     the visual card directly in one tap! Set secret: NTFY_TOPIC
  *   - Telegram (optional): sends note + "Open Visual Card" button.
  *     Set secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
  *
  * Manual test URL:
- *   https://<your-worker>.workers.dev/test?slot=morning&day=1
+ *   https://<your-worker>.workers.dev/test?slot=midday&day=2
  */
 
 const SITE_URL = "https://allyyeo.github.io/daily-reframe-bot/";
 const SCHEDULE_URL = `${SITE_URL}schedule.json`;
 const START_DATE = "2026-11-29";
-const TZ = "America/Los_Angeles";
+const DEFAULT_TZ = "Asia/Singapore"; // UTC+8 (no DST)
 
 const SLOTS = {
-  morning: { hour: 5, label: "5AM", emoji: "🌅", tag: "Set the frame" },
-  midday:  { hour: 12, label: "12PM", emoji: "☀️", tag: "In the arena" },
-  evening: { hour: 17, label: "5PM", emoji: "🌇", tag: "Recalibrate" },
+  morning: { hour: 5, label: "5AM", emoji: "🌅" },
+  midday:  { hour: 12, label: "12PM", emoji: "☀️" },
+  evening: { hour: 17, label: "5PM", emoji: "🌇" },
 };
 
-function getPacificParts(date = new Date()) {
+function getLocalParts(tz, date = new Date()) {
   const parts = Object.fromEntries(
     new Intl.DateTimeFormat("en-CA", {
-      timeZone: TZ,
+      timeZone: tz,
       year: "numeric",
       month: "2-digit",
       day: "2-digit",
@@ -59,7 +59,16 @@ function detectSlotForHour(hour) {
   return null;
 }
 
-async function sendNtfy(topic, title, body, clickUrl) {
+function cleanTopic(raw) {
+  return String(raw || "")
+    .trim()
+    .replace(/^https?:\/\/ntfy\.sh\//i, "")
+    .replace(/^\/+|\/+$/g, "");
+}
+
+async function sendNtfy(rawTopic, title, body, clickUrl) {
+  const topic = cleanTopic(rawTopic);
+  if (!topic) throw new Error("NTFY_TOPIC is empty");
   const res = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
     method: "POST",
     headers: {
@@ -71,7 +80,7 @@ async function sendNtfy(topic, title, body, clickUrl) {
     },
     body,
   });
-  if (!res.ok) throw new Error(`ntfy failed: ${res.status} ${await res.text()}`);
+  if (!res.ok) throw new Error(`ntfy failed (${res.status}): ${await res.text()}`);
 }
 
 async function sendTelegram(token, chatId, title, body, day, clickUrl) {
@@ -93,16 +102,18 @@ async function sendTelegram(token, chatId, title, body, day, clickUrl) {
 }
 
 async function dispatchSlot(env, slot, overrideDay = null) {
-  const res = await fetch(SCHEDULE_URL);
-  if (!res.ok) throw new Error(`Could not fetch schedule: ${res.status}`);
+  const tz = env.TZ || DEFAULT_TZ;
+  const res = await fetch(SCHEDULE_URL, {
+    headers: { "User-Agent": "daily-reframe-worker/1.0" },
+  });
+  if (!res.ok) throw new Error(`Could not fetch schedule (${res.status})`);
   const schedule = await res.json();
 
-  const { dateStr } = getPacificParts();
+  const { dateStr } = getLocalParts(tz);
   const day = overrideDay || getDayNumber(dateStr, schedule.length);
   const note = schedule[day - 1][slot];
   const cfg = SLOTS[slot];
 
-  // Note: ntfy HTTP Title header must be ASCII-safe; keep emoji + model in body if non-ASCII
   const displayTitle = `${cfg.emoji} ${cfg.label} · ${note.model}`;
   const asciiTitle = `Daily Reframe - ${cfg.label} (Day ${day}/365)`;
   const clickUrl = `${SITE_URL}?day=${day}&slot=${slot}`;
@@ -127,15 +138,16 @@ async function dispatchSlot(env, slot, overrideDay = null) {
     sent.push("telegram");
   }
 
-  return { day, slot, sent, clickUrl, note };
+  return { day, slot, tz, sent, clickUrl, note };
 }
 
 export default {
   async scheduled(event, env, ctx) {
-    const { hour } = getPacificParts(new Date(event.scheduledTime));
+    const tz = env.TZ || DEFAULT_TZ;
+    const { hour } = getLocalParts(tz, new Date(event.scheduledTime));
     const slot = detectSlotForHour(hour);
     if (!slot) {
-      console.log(`Pacific hour=${hour}: not a send slot (DST pair), skipping.`);
+      console.log(`hour=${hour} (${tz}): not a send slot, skipping.`);
       return;
     }
     const result = await dispatchSlot(env, slot);
@@ -143,19 +155,30 @@ export default {
   },
 
   async fetch(request, env) {
-    const url = new URL(request.url);
-    if (url.pathname === "/test") {
-      if (env.TEST_KEY && url.searchParams.get("key") !== env.TEST_KEY) {
-        return new Response("Unauthorized", { status: 401 });
-      }
-      const slot = url.searchParams.get("slot") || "morning";
-      const dayParam = parseInt(url.searchParams.get("day") || "", 10);
-      const day = Number.isFinite(dayParam) && dayParam >= 1 && dayParam <= 365 ? dayParam : null;
-      if (!SLOTS[slot]) return new Response("Invalid slot", { status: 400 });
+    try {
+      const url = new URL(request.url);
+      if (url.pathname === "/test") {
+        if (env.TEST_KEY && url.searchParams.get("key") !== env.TEST_KEY) {
+          return new Response("Unauthorized", { status: 401 });
+        }
+        const slot = url.searchParams.get("slot") || "morning";
+        const dayParam = parseInt(url.searchParams.get("day") || "", 10);
+        const day = Number.isFinite(dayParam) && dayParam >= 1 && dayParam <= 365 ? dayParam : null;
+        if (!SLOTS[slot]) return new Response("Invalid slot", { status: 400 });
 
-      const result = await dispatchSlot(env, slot, day);
-      return Response.json({ ok: true, ...result });
+        const result = await dispatchSlot(env, slot, day);
+        return Response.json({ ok: true, ...result });
+      }
+      return Response.redirect(SITE_URL, 302);
+    } catch (err) {
+      return Response.json(
+        {
+          ok: false,
+          error: err?.message || String(err),
+          hasNtfyTopic: Boolean(env?.NTFY_TOPIC),
+        },
+        { status: 500 }
+      );
     }
-    return Response.redirect(SITE_URL, 302);
   },
 };

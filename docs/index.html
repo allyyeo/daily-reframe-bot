@@ -500,7 +500,7 @@
 
   <script>
     const START_DATE = "2026-11-29";
-    const TZ = "America/Los_Angeles";
+    const TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Singapore";
     const SLOT_ORDER = ["morning", "midday", "evening"];
     const SLOT_META = {
       morning: { label: "🌅 5AM", intent: "Set the frame", themeColor: "#111216" },
