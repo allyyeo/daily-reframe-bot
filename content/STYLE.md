@@ -1,6 +1,6 @@
 # Daily Reframe — Writing Guide
 
-The user gets 3 Telegram pushes per day for 365 days (5am / 12pm / 5pm Pacific).
+The user gets 3 Telegram pushes per day for 365 days (5am / 12pm / 5pm Malaysia time, UTC+8).
 Each push = ONE short note that **reframes how she thinks**. Not a quote. Not a definition. A mindset flip.
 
 ## Slots

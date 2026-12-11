@@ -28,7 +28,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TZ_NAME: America/Los_Angeles
+          TZ_NAME: Asia/Kuala_Lumpur
           START_DATE: "2026-11-29"
         run: |
           ARGS="--slot ${{ github.event.inputs.slot || 'morning' }}"
