@@ -1,7 +1,9 @@
 /**
  * Daily Reframe — Cloudflare Worker (on-the-second Cron Trigger)
  *
- * Fires at exact 5:00 AM, 12:00 PM, 5:00 PM in TZ (default: Asia/Singapore, UTC+8).
+ * Fires at exact 5:00 AM, 12:00 PM, 5:00 PM in TZ (default: Asia/Kuala_Lumpur, UTC+8).
+ * Cron triggers run in UTC, so they must be 0 21 * * *, 0 4 * * * and 0 9 * * *
+ * (see wrangler.toml). If they are set to other hours, nothing is sent.
  * Supports:
  *   - ntfy (recommended for Android): native phone notification; tapping opens
  *     the visual card directly in one tap! Set secret: NTFY_TOPIC
@@ -14,8 +16,10 @@
 
 const SITE_URL = "https://allyyeo.github.io/daily-reframe-bot/";
 const SCHEDULE_URL = `${SITE_URL}schedule.json`;
+// One phone-shaped picture per note, kept on the repo's "cards" branch.
+const CARD_BASE = "https://raw.githubusercontent.com/allyyeo/daily-reframe-bot/cards/cards/";
 const START_DATE = "2026-11-29";
-const DEFAULT_TZ = "Asia/Singapore"; // UTC+8 (no DST)
+const DEFAULT_TZ = "Asia/Kuala_Lumpur"; // UTC+8 (no DST)
 
 const SLOTS = {
   morning: { hour: 5, label: "5AM", emoji: "🌅" },
@@ -66,7 +70,11 @@ function cleanTopic(raw) {
     .replace(/^\/+|\/+$/g, "");
 }
 
-async function sendNtfy(rawTopic, title, body, clickUrl) {
+function cardUrl(day, slot) {
+  return `${CARD_BASE}day${String(day).padStart(3, "0")}-${slot}.png`;
+}
+
+async function sendNtfy(rawTopic, title, body, clickUrl, imageUrl) {
   const topic = cleanTopic(rawTopic);
   if (!topic) throw new Error("NTFY_TOPIC is empty");
   const res = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
@@ -76,7 +84,8 @@ async function sendNtfy(rawTopic, title, body, clickUrl) {
       Click: clickUrl,
       Priority: "default",
       Tags: "sparkles",
-      Actions: `view, Open Visual Card, ${clickUrl}`,
+      Attach: imageUrl,
+      Filename: imageUrl.split("/").pop(),
     },
     body,
   });
@@ -101,28 +110,31 @@ async function sendTelegram(token, chatId, title, body, day, clickUrl) {
   if (!data.ok) throw new Error(`Telegram failed: ${JSON.stringify(data)}`);
 }
 
-async function dispatchSlot(env, slot, overrideDay = null) {
+async function dispatchSlot(env, slot, overrideDay = null, when = new Date()) {
   const tz = env.TZ || DEFAULT_TZ;
   const res = await fetch(SCHEDULE_URL, {
     headers: { "User-Agent": "daily-reframe-worker/1.0" },
+    cf: { cacheTtl: 0 },
   });
   if (!res.ok) throw new Error(`Could not fetch schedule (${res.status})`);
   const schedule = await res.json();
 
-  const { dateStr } = getLocalParts(tz);
+  const { dateStr } = getLocalParts(tz, when);
   const day = overrideDay || getDayNumber(dateStr, schedule.length);
   const note = schedule[day - 1][slot];
   const cfg = SLOTS[slot];
 
   const displayTitle = `${cfg.emoji} ${cfg.label} · ${note.model}`;
   const asciiTitle = `Daily Reframe - ${cfg.label} (Day ${day}/365)`;
-  const clickUrl = `${SITE_URL}?day=${day}&slot=${slot}`;
+  const imageUrl = cardUrl(day, slot);
+  // Tapping the alert opens the bare card picture.
+  const clickUrl = imageUrl;
 
   const sent = [];
 
   if (env.NTFY_TOPIC) {
     const ntfyBody = `${note.model}\n${note.text}`;
-    await sendNtfy(env.NTFY_TOPIC, asciiTitle, ntfyBody, clickUrl);
+    await sendNtfy(env.NTFY_TOPIC, asciiTitle, ntfyBody, clickUrl, imageUrl);
     sent.push("ntfy");
   }
 
@@ -144,13 +156,17 @@ async function dispatchSlot(env, slot, overrideDay = null) {
 export default {
   async scheduled(event, env, ctx) {
     const tz = env.TZ || DEFAULT_TZ;
-    const { hour } = getLocalParts(tz, new Date(event.scheduledTime));
+    const when = new Date(event.scheduledTime);
+    const { hour } = getLocalParts(tz, when);
     const slot = detectSlotForHour(hour);
     if (!slot) {
-      console.log(`hour=${hour} (${tz}): not a send slot, skipping.`);
+      console.log(
+        `cron "${event.cron}" fired at local hour ${hour} (${tz}): not a send slot, skipping. ` +
+          "Check the cron triggers match wrangler.toml."
+      );
       return;
     }
-    const result = await dispatchSlot(env, slot);
+    const result = await dispatchSlot(env, slot, null, when);
     console.log("Sent:", JSON.stringify(result));
   },
 
@@ -168,6 +184,18 @@ export default {
 
         const result = await dispatchSlot(env, slot, day);
         return Response.json({ ok: true, ...result });
+      }
+      if (url.pathname === "/status") {
+        const tz = env.TZ || DEFAULT_TZ;
+        const { dateStr, hour } = getLocalParts(tz);
+        return Response.json({
+          ok: true,
+          tz,
+          localDate: dateStr,
+          localHour: hour,
+          expectedCronsUtc: ["0 21 * * *", "0 4 * * *", "0 9 * * *"],
+          hasNtfyTopic: Boolean(env.NTFY_TOPIC),
+        });
       }
       return Response.redirect(SITE_URL, 302);
     } catch (err) {

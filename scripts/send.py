@@ -4,7 +4,7 @@
 Env:
   TELEGRAM_BOT_TOKEN  (required unless --dry-run)
   TELEGRAM_CHAT_ID    (required unless --dry-run)
-  TZ_NAME             default America/Los_Angeles
+  TZ_NAME             default Asia/Kuala_Lumpur
   START_DATE          default 2026-11-29 (Day 1)
 
 Usage:
@@ -31,7 +31,7 @@ SLOTS = {
     "evening": {"hour": 17, "label": "🌇 5PM", "tag": "Recalibrate"},
 }
 # Cron fires a few minutes BEFORE the target; we sleep until the exact time.
-# Two crons per slot cover PST/PDT; only the one inside this window sends.
+# Malaysia has no daylight saving, so one cron per slot is enough.
 EARLY_MIN, LATE_MIN = 15, 50
 
 
@@ -99,7 +99,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    tz = ZoneInfo(os.environ.get("TZ_NAME") or "America/Los_Angeles")
+    tz = ZoneInfo(os.environ.get("TZ_NAME") or "Asia/Kuala_Lumpur")
     start = dt.date.fromisoformat(os.environ.get("START_DATE") or "2026-11-29")
     now = dt.datetime.now(tz)
 

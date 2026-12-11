@@ -1,6 +1,6 @@
 # Daily Reframe 🧠
 
-365 days of mindset reframes — **3 native phone notifications a day** (5:00 AM, 12:00 PM, 5:00 PM Pacific). Tap any notification to open a clean, auto-themed visual card.
+365 days of mindset reframes — **3 native phone notifications a day** (5:00 AM, 12:00 PM, 5:00 PM Malaysia time, UTC+8). Tap any notification to open a clean, auto-themed visual card.
 
 - **Live visual app:** https://allyyeo.github.io/daily-reframe-bot/
 - **Auto time-of-day themes:**
@@ -26,10 +26,11 @@
 5. Click **Settings → Variables and Secrets → Add**:
    - **Type:** Secret · **Name:** `NTFY_TOPIC` · **Value:** your topic name (e.g. `ally-reframe-7392`)
    - *(Optional)* Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` too if you also want Telegram messages with an **"Open Visual Card"** button.
-6. Click **Settings → Trigger Events → Cron Triggers → Add** and add these 3 crons (covers both PST & PDT automatically):
-   - `0 12,13 * * *` *(5:00 AM Pacific)*
-   - `0 19,20 * * *` *(12:00 PM Pacific)*
-   - `0 0,1 * * *` *(5:00 PM Pacific)*
+6. Click **Settings → Trigger Events → Cron Triggers**. Delete any old crons, then add exactly these 3 (Cloudflare crons run in UTC; Malaysia is UTC+8 with no daylight saving):
+   - `0 21 * * *` *(5:00 AM Malaysia)*
+   - `0 4 * * *` *(12:00 PM Malaysia)*
+   - `0 9 * * *` *(5:00 PM Malaysia)*
+7. *(Optional check)* Open `https://daily-reframe-notifier.<your-subdomain>.workers.dev/status`. It should show `"tz": "Asia/Kuala_Lumpur"` and your current Malaysia hour. If it shows another time zone, delete any `TZ` variable in the Worker settings.
 
 ### Step 3 — Test it in 1 click!
 Open in your browser:

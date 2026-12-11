@@ -2,12 +2,14 @@ name = "daily-reframe-notifier"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 
-# Fires on the exact minute at 5:00 AM, 12:00 PM, and 5:00 PM Pacific.
-# Each pair covers PDT (UTC-7) and PST (UTC-8); worker.js checks local
-# Pacific hour so only the active one sends.
+# Cloudflare cron triggers always run in UTC.
+# Malaysia (Asia/Kuala_Lumpur) is UTC+8 all year, with no daylight saving:
+#   5:00 AM MYT  = 21:00 UTC (the evening before)
+#   12:00 PM MYT = 04:00 UTC
+#   5:00 PM MYT  = 09:00 UTC
 [triggers]
 crons = [
-  "0 12,13 * * *",
-  "0 19,20 * * *",
-  "0 0,1 * * *"
+  "0 21 * * *",
+  "0 4 * * *",
+  "0 9 * * *"
 ]
